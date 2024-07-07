@@ -5,4 +5,7 @@
 
 **Video**  
 
-[TMS9918 VDP display modes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/TMS9918-VDP-display-modes)
+[TMS9918 VDP display modes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/TMS9918-VDP-display-modes)  
+
+**Video API**  
+[vdp_set_bdcolor](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_set_bdcolor)
