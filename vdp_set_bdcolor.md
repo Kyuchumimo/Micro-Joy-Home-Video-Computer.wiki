@@ -1,4 +1,3 @@
-# vdp_set_bdcolor
 🧩 _This is a general-purpose video-related function._  
 
 `vdp_set_bdcolor(color)`
