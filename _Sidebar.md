@@ -10,5 +10,5 @@
 **Video API**  
 
 [vdp_set_bdcolor](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_set_bdcolor)  
-[vdp_print](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_print)
+[vdp_print](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_print)  
 [vdp_cls](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_cls)
