@@ -1,4 +1,3 @@
-# vdp_print
 🧩 _This is a general-purpose video-related function._  
 
 `vdp_print(text, x, y)`
