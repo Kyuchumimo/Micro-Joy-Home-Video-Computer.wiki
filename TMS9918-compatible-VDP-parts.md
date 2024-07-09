@@ -16,7 +16,7 @@ The following list of parts are compatible with the TMS9918:
 
 |Model   |Native video output   |Memory                                                                                    |
 |--------|----------------------|------------------------------------------------------------------------------------------|
-|V9938   |?                     |64 kB via x4 uPD41464 or MB81464 or HY53C464 or HM50464 DRAM (64kx4-bit)                  |
+|V9938   |?                     |64 kB via x4 D41464 or MB81464 or HY53C464 or HM50464 DRAM (64kx4-bit)                  |
 |V9958   |?                     |?                                                                                         |
 |V9990   |?                     |?                                                                                         |
 
