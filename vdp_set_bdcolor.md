@@ -1,4 +1,4 @@
-🧩 _This is a general-purpose video-related function._  
+🧩🖼️ _This is a general-purpose video-related function._  
 
 `vdp_set_bdcolor(color)`
 
