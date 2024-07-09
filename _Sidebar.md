@@ -18,5 +18,5 @@
 
 **Audio API**
 
-[music.reset](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.reset)
+[music.reset](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.reset)  
 [music.load_vgm](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.load_vgm)
