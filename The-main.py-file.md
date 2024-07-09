@@ -13,3 +13,4 @@ If an error occurs during program execution, a red screen will appear showing th
 
 ![micro_joy_hvc_error png](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/assets/74131798/56737152-b575-4fc2-819c-a6a162212de7)
 
+This file **must be present in the root of the internal memory** of the microcontroller.
