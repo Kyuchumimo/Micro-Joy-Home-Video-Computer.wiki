@@ -1,6 +1,6 @@
 🧩🔊 _This is a general-purpose audio-related function._
 
-`music.load_vgm`
+`music.load_vgm(filename)`
 
 ## Parameters
 * **filename**: The VGM song to load. This VGM file must be converted before it can be played by the library.
