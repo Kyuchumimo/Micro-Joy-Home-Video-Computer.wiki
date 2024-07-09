@@ -8,6 +8,7 @@
 
 **Video**  
 
+[TMS9918 compatible VDP parts](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/TMS9918-compatible-VDP-parts)  
 [TMS9918 VDP display modes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/TMS9918-VDP-display-modes)  
 [Color palette](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Color-palette)
 
