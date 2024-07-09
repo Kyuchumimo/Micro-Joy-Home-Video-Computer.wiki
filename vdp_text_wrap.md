@@ -11,8 +11,9 @@
 * **h**: box height boundaries
 * **border**: backdrop color
 
+_Note: Parameter naming convention may change in the future_
+
 ## Description
 This function is similar to vdp_print, but it makes a new line every time the box width boundaries are exceeded.
 
 It is useful for text screens or text dialog boxes.
-
