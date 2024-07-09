@@ -14,7 +14,8 @@
 [vdp_print](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_print)  
 [vdp_cls](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_cls)  
 [vdp_mset](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_mset)  
-[vdp_textcolor](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_textcolor)
+[vdp_textcolor](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_textcolor)  
+[vdp_sprite_set_position](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_sprite_set_position)
 
 **Audio API**
 
