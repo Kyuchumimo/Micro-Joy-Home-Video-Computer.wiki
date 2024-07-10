@@ -16,13 +16,13 @@ The following list of parts are compatible with the TMS9918:
 
 |Model|Native video output|Typical memory requirements|Clock|
 |-|-|-|-|
-|V9938|composite NTSC and RGB with CSYNC|16 to 64 kB using 16Kx1b, 16Kx4b, 64Kx1b or 64Kx4b DRAM |21.4772 MHz XTAL or external oscilator @ XTAL1|
-|V9958|RGB with CSYNC|16 to 64 kB using 16Kx1b, 16Kx4b, 64Kx1b or 64Kx4b DRAM |21.4772 MHz XTAL or external oscilator @ XTAL1|
-|V9978 (never released)|RGB with CSYNC|128 to 512 kB using 64Kx4b, 128Kx8b or 256Kx4b DRAM |21.4772 MHz XTAL or external oscilator @ XTAL1|
+|V9938|composite NTSC and RGB with CSYNC|16 to 64 KB using 16Kx1b, 16Kx4b, 64Kx1b or 64Kx4b DRAM |21.4772 MHz XTAL or external oscilator @ XTAL1|
+|V9958|RGB with CSYNC|16 to 64 KB using 16Kx1b, 16Kx4b, 64Kx1b or 64Kx4b DRAM |21.4772 MHz XTAL or external oscilator @ XTAL1|
+|V9978 (never released)|RGB with CSYNC|128 to 512 KB using 64Kx4b, 128Kx8b or 256Kx4b DRAM |21.4772 MHz XTAL or external oscilator @ XTAL1|
 
 * Sega
 
 |Model|Native video output|Typical memory requirements|Clock|
 |-|-|-|-|
-|315-5124|RGB with CSYNC|16 kB using 8Kx8b PSRAM|10.7386 MHz (NTSC) or 10.6406 MHz (PAL) XTAL|
-|315-5246|RGB with CSYNC|16 kB using 8Kx8b PSRAM|10.7386 MHz (NTSC) or 10.6406 MHz (PAL) XTAL|
+|315-5124|RGB with CSYNC|16 KB using 8Kx8b PSRAM|10.7386 MHz (NTSC) or 10.6406 MHz (PAL) XTAL|
+|315-5246|RGB with CSYNC|16 KB using 8Kx8b PSRAM|10.7386 MHz (NTSC) or 10.6406 MHz (PAL) XTAL|
