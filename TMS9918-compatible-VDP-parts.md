@@ -8,9 +8,9 @@ The following list of parts are compatible with the TMS9918:
 |TMS9918A|composite NTSC|16KB using 4Kx1b, 8Kx1b, or 16Kx1b DRAM |10.7386 MHz (NTSC) XTAL or external oscilator @ both XTAL1 and XTAL2|
 |TMS9928A|component (YPbPr) NTSC|16KB using 4Kx1b, 8Kx1b, or 16Kx1b DRAM |10.7386 MHz (NTSC) XTAL or external oscilator @ both XTAL1 and XTAL2|
 |TMS9929A|component (YPbPr) PAL |16KB using 4Kx1b, 8Kx1b, or 16Kx1b DRAM |10.6406 MHz (PAL) XTAL or external oscilator @ both XTAL1 and XTAL2|
-|TMS9118 |composite NTSC|16KB using 4Kx1b, 8Kx1b, or 16Kx1b DRAM |10.7386 MHz (NTSC) XTAL or external oscilator @ both XTAL1 and XTAL2|
-|TMS9128 |component (YPbPr) NTSC|16KB using 4Kx1b, 8Kx1b, or 16Kx1b DRAM |10.7386 MHz (NTSC) XTAL or external oscilator @ both XTAL1 and XTAL2|
-|TMS9129 |component (YPbPr) PAL|16KB using 4Kx1b, 8Kx1b, or 16Kx1b DRAM |10.6406 MHz (PAL) XTAL or external oscilator @ both XTAL1 and XTAL2|
+|TMS9118 |composite NTSC|16KB using 16Kx4b DRAM |10.7386 MHz (NTSC) XTAL or external oscilator @ both XTAL1 and XTAL2|
+|TMS9128 |component (YPbPr) NTSC|16KB using 16Kx4b DRAM |10.7386 MHz (NTSC) XTAL or external oscilator @ both XTAL1 and XTAL2|
+|TMS9129 |component (YPbPr) PAL|16KB using 16Kx4b DRAM |10.6406 MHz (PAL) XTAL or external oscilator @ both XTAL1 and XTAL2|
 
 * Yamaha
 
