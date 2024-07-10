@@ -1,4 +1,4 @@
-_🧩🔊 This is a general-purpose audio-related function._
+🧩🔊 _This is a general-purpose audio-related function._
 
 `music.reset()`
 
