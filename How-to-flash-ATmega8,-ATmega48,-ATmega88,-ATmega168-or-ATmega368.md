@@ -36,4 +36,6 @@ In order for the PC to recognize your USBasp, a driver installation is required.
 Go to https://zadig.akeo.ie/ and download the latest version of Zadig. Zadig does not require installation to run.  
 ![zadig](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/assets/74131798/8d493039-4291-4d42-a6de-f202e088197b)
 
-I recommend that you install libusbK (v3.1.0.0) as driver for your USBasp. If it does not work, try another driver
+I recommend that you install libusbK (v3.1.0.0) as driver for your USBasp. If it does not work, try another driver  
+
+...
