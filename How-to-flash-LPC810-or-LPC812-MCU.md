@@ -25,8 +25,6 @@ You will also need to download [Flash Magic](https://www.flashmagictool.com/)
 Go to the download tab, get the latest version and install it.  
 The installation process is straightforward. Accept the terms and conditions, Next, Next, Next, Next, Install, Finish.
 
-_Note: To use the LPC812 microcontroller on a breadboard requires a SOP20 to DIP20 adapter or equivalent._  
-
 _Note: Both the LPC810 and LPC812 only tolerate power supply and voltage levels of 3.3v. Check that the USB to TTL adapter has a 3.3v output. Some of them need to open them and change the power output connection. If your adapter does not have a 3.3v output, you will need to use a 3.3v voltage regulator._   
 _Below is a list of the most popular parts:_  
 * _AMS1117-3.3_
@@ -42,6 +40,8 @@ The connections to flash the LPC810 microcontroller are as follows:
 
 The connections to flash the LPC812 microcontroller are as follows:  
 ![microcontrollers_LPC812_ISP_637w](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/assets/74131798/075fcd5a-75ac-4231-8a03-fca88b7fd785)
+
+_Note: To use the LPC812 microcontroller on a breadboard requires a SOP20 to DIP20 adapter or equivalent._  
 
 1. In the Flash Magic software select your device (for LPC810 select LPC810M021FN8 (LPC800), for LPC812 select LPC812M101JD20 (LPC800) or equivalent).
 2. Then select the COM port that your PC has assigned to the USB to TTL adapter (you can check in the device manager in the Ports (COM and LPT) category).
