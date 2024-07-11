@@ -44,7 +44,7 @@ The connections to flash the ATmega8, ATmega48, ATmega88, ATmega168 or ATmega368
 
 _Note: If you rescue a microcontroller from a circuit board, do not forget to place the crystal on terminals XTAL1 and XTAL2 before programming.  
 By default from factory the ATmega8, ATmega48, ATmega88, ATmega168 and ATmega368 are shipped with internal RC oscillator at 8.0MHz and with the fuse CKDIV8 programmed, resulting in 1.0MHz system clock.
-You will need to change the fuse configuration so that the microcontroller can support an external crystal oscilator. See the data sheet for more information. These fuses can be changed also with Khazama AVR Programmer_
+You will need to change the fuse configuration so that the microcontroller can support an external crystal oscilator. See the data sheet for more information. These fuses can also be changed with Khazama AVR Programmer_
 
 1. In the Khazama AVR Programmer software select your device.
 
