@@ -5,7 +5,7 @@ SoundCortexLPC has 4 different versions.
 * SoundCortex_PSG.hex               -> For LPC810 MCU. PSG only via I2C protocol  
 * SoundCortex_PSG_SCC.hex           -> For LPC810 MCU. PSG + SCC via I2C protocol  
 * SoundCortex_SPI_PSG_SCC.hex       -> For LPC810 MCU. PSG + SCC via SPI protocol  
-* SoundCortex_812_IOEXT_PSG_SCC.hex -> For LPC810 MCU. PSG + SCC via IOEXT protocol  
+* SoundCortex_812_IOEXT_PSG_SCC.hex -> For LPC812 MCU. PSG + SCC via IOEXT protocol  
 (for I2C/SPI protocol you need to build it yourself with the source code using MCUXpresso IDE)
 
 _Note: To use the I2C protocol, it requires that you place 1K ohm pull-up resistors on the SDA and SCK lines.  
