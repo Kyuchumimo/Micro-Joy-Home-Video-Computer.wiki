@@ -28,7 +28,8 @@
 
 **Audio**
 
-[How to flash LPC810 or LPC812 MCU](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-flash-LPC810-or-LPC812-MCU)
+[How to flash LPC810 or LPC812 MCU](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-flash-LPC810-or-LPC812-MCU)  
+[How to flash ATmega8, ATmega48, ATmega88, ATmega168 or ATmega368](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-flash-ATmega8,-ATmega48,-ATmega88,-ATmega168-or-ATmega368)  
 
 **Audio API**
 
