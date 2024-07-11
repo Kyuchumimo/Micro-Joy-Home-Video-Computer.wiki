@@ -36,6 +36,46 @@ In order for the PC to recognize your USBasp, a driver installation is required.
 Go to https://zadig.akeo.ie/ and download the latest version of Zadig. Zadig does not require installation to run.  
 ![zadig](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/assets/74131798/8d493039-4291-4d42-a6de-f202e088197b)
 
-I recommend that you install libusbK (v3.1.0.0) as driver for your USBasp. If it does not work, try another driver  
+I recommend that you install libusbK (v3.1.0.0) as driver for your USBasp. If it does not work, try another driver.  
 
-...
+The connections to flash the ATmega8, ATmega48, ATmega88, ATmega168 or ATmega368 microcontroller are as follows:  
+
+![microcontrollers_atmegaxx8_ISP_637w](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/assets/74131798/7c687721-c974-4842-9e89-805cc550bcaa)
+
+_Note: If you rescue a microcontroller from a circuit board, do not forget to place the crystal on terminals XTAL1 and XTAL2 before programming.  
+By default from factory the ATmega8, ATmega48, ATmega88, ATmega168 and ATmega368 are shipped with internal RC oscillator at 8.0MHz and with the fuse CKDIV8 programmed, resulting in 1.0MHz system clock.
+You will need to change the fuse configuration so that the microcontroller can support an external crystal oscilator. See the data sheet for more information. These fuses can be changed also with Khazama AVR Programmer_
+
+1. In the Khazama AVR Programmer software select your device.
+
+_Note: To check that your microcontroller is alive and responding to communications, go to Command > Read Chip Signature, if all goes well, you should get a window showing your microcontroller Chip Signature. If there is a Chip Signature mismatch, check that you have selected the correct microcontroller model and that the circuit connections are well done._
+
+2. Make sure the microcontroller is clean by going to Command > Erase Chip.
+
+3. Go to File > Load FLASH file to Buffer and load the .hex file containing AVR-AY firmware.  
+This .hex file has the following format:  
+```
+AY_Emul_XXX_Nch_KK_MM.hex  
+	XXX - version number
+	N - number of channels 2 or 3
+	KK - MCU type (m8 - Atmega8, m48 - Atmega48, etc...)
+	MM - volume table type ay or ym
+Examples:
+AY_Emul_XXX_2ch_m8_ay.hex 	- firmware HEX file to flash (2 channel version with AY volume table for Atmega8)
+AY_Emul_XXX_3ch_m328_ym.hex 	- firmware HEX file to flash (3 channel version with YM volume table for Atmega328)
+```
+
+4. Go to File > Load EEPROM file to Buffer and load the .hex file containing AVR-AY configuration.  
+This .hex file has the following format:  
+```
+Conf_XXX_YYMHz_ZZMhz.hex	- configuration file for emulator to write to EEPROM
+	where XXX - standard, parallel or serial
+		standard - use both types of connection parallel and serial
+		parallel - use only parallel mode connection for using in real hardware (e.g. ZX-Spectrum)
+		serial - use only serial mode connection (use RX pin on atmega8 with USB->TTL converter and AYPlayer or other software)
+	YY - Atmega oscillator frequency
+	ZZ - AY/YM chip oscillator frequency emulation 1_75 = 1.75MHz, 2 - 2MHz
+```
+I recommend that you use the 1.75 MHz version for AY-3-8910/YM2149F clock. This is the clock frequency used by the ZX spectrum, 2 MHz is the frequency used by the Atari ST.
+
+5. Click on Auto Program and you are done.
