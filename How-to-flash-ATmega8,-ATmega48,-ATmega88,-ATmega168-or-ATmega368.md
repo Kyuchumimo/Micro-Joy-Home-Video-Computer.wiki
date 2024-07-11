@@ -24,7 +24,7 @@ The latest version of AVR-AY supports the following crystal clock frequencies:
 * 32 MHz
 * 40 MHz
 
-_Note: The latest version does not work on stock Arduino UNO or Arduino Nano development boards due to clock requirements. However, there are older versions that do support 8 Mhz internal RC and 16 MHz XTAL. If you wish to go this route, consider that the sound experience and mode of operation may not be optimal._
+_Note: The latest version does not work on stock Arduino UNO or Arduino Nano development boards due to clock requirements. However, there are older versions that do support 8 Mhz internal RC or 16 MHz XTAL. If you wish to go this route, consider that the sound experience and mode of operation may not be optimal._
 
 To flash the microcontroller, you need to have a USBasp USB programmer for Atmel AVR controllers.
 
