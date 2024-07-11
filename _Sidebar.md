@@ -26,6 +26,9 @@
 [vdp_sprite_set_position](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_sprite_set_position)  
 [vdp_text_wrap](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_text_wrap)
 
+**Audio**  
+[How to flash LPC810 and LPC812 MCU](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-flash-LPC810-and-LPC812-MCU)
+
 **Audio API**
 
 [music.reset](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.reset)  
