@@ -76,6 +76,6 @@ Conf_XXX_YYMHz_ZZMhz.hex	- configuration file for emulator to write to EEPROM
 	YY - Atmega oscillator frequency
 	ZZ - AY/YM chip oscillator frequency emulation 1_75 = 1.75MHz, 2 - 2MHz
 ```
-I recommend that you use the 1.75 MHz version for AY-3-8910/YM2149F clock. This is the clock frequency used by the ZX spectrum, 2 MHz is the frequency used by the Atari ST.
+I recommend that you use the 1.75 MHz version for AY-3-8910/YM2149F clock. This is the clock frequency used by the ZX spectrum, 2 MHz is the frequency used by the Atari ST. Also use the serial version to reduce the pin count to just one via UART.
 
 5. Click on Auto Program and you are done.
