@@ -38,4 +38,7 @@
 [music.reset](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.reset)  
 [music.load_vgm](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.load_vgm)  
 [music.tick](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.tick)  
-[music.set_vol](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.set_vol)
+[music.set_vol](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.set_vol)  
+
+**Input API**
+[read_input](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/read_input)
