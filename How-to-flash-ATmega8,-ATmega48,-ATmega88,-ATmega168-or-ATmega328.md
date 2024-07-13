@@ -28,15 +28,21 @@ _Note: The latest version does not work on stock Arduino UNO or Arduino Nano dev
 
 To flash the microcontroller, you need to have a USBasp USB programmer for Atmel AVR controllers.
 
-You will also need to download [Khazama AVR Programmer](http://www.khazama.com/project/programmer/)
-
-![2](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/assets/74131798/a7ef3f2f-f09f-4e7b-a0ab-7fa64ca2ebf2)
-
 In order for the PC to recognize your USBasp, a driver installation is required.  
 Go to https://zadig.akeo.ie/ and download the latest version of Zadig. Zadig does not require installation to run.  
+
 ![zadig](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/assets/74131798/8d493039-4291-4d42-a6de-f202e088197b)
 
 I recommend that you install libusbK (v3.1.0.0) as driver for your USBasp. If it does not work, try another driver.  
+
+There are a multitude of programs for flashing this series of microcontrollers. Some of the most popular options are listed below:
+* [Khazama AVR Programmer](http://www.khazama.com/project/programmer/)
+* [AVR8 Burn-O-Mat](http://avr8-burn-o-mat.brischalle.de/)
+* [AVRDUDESS](https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)
+
+For this example we will use Khazama AVR Programmer.
+
+![2](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/assets/74131798/a7ef3f2f-f09f-4e7b-a0ab-7fa64ca2ebf2)
 
 The connections to flash the ATmega8, ATmega48, ATmega88, ATmega168 or ATmega328 microcontroller are as follows:  
 
