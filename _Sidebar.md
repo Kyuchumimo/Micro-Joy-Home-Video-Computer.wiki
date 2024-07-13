@@ -35,6 +35,7 @@
 [How to flash ATmega8, ATmega48, ATmega88, ATmega168 or ATmega328](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-flash-ATmega8,-ATmega48,-ATmega88,-ATmega168-or-ATmega328)  
 [AY-3-8910](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/AY%E2%80%903%E2%80%908910)  
 [Konami SCC](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Konami-SCC)  
+[Clock sources](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Clock-sources)  
 
 **Audio API**
 
