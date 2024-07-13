@@ -8,6 +8,8 @@
 [The main.py file](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/The-main.py-file)
 
 **MCU**  
+
+[What is MicroPython?](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/What-is-MicroPython%3F)  
 [How to install MicroPython](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-install-MicroPython)
 
 **Video**  
