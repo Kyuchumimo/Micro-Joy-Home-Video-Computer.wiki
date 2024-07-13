@@ -41,7 +41,8 @@
 [music.set_vol](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.set_vol)  
 
 **Input**  
-PISO shift register compatible gamepad parts  
+
+[PISO shift register compatible gamepad parts](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/PISO-shift-register-compatible-gamepad)  
 
 **Input API**  
 
