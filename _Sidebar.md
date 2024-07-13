@@ -39,6 +39,7 @@
 [music.load_vgm](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.load_vgm)  
 [music.tick](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.tick)  
 [music.set_vol](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.set_vol)  
+[AY-3-8910 compatible PSG parts](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/AY%E2%80%903%E2%80%908910-compatible-PSG-parts)  
 
 **Input**  
 
