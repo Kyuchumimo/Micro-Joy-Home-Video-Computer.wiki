@@ -43,6 +43,7 @@
 [music.load_vgm](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.load_vgm)  
 [music.tick](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.tick)  
 [music.set_vol](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.set_vol)  
+[music.play_freq](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.play_freq)  
 
 **Input**  
 
