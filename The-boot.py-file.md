@@ -2,9 +2,9 @@ When the computer is turned on, this is the first thing that runs. Think of it a
 
 ![micro_joy_hvc_boot png](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/assets/74131798/e6b74815-7f4c-4401-8be5-87d569ab5f4e)
 
-This file imports libraries, creates constants (like some pin descriptions (not all pin descriptions are found in boot.py, some pin descriptions are found in the libraries themselves)), functions and initializes the hardware.
+This file imports libraries, creates constants (like some pin assignment (not all pin assignment are found in boot.py, some pin assignment are found in the libraries themselves)), functions and initializes the hardware (clears VRAM, display text, play some tones).
 
-Its purpose is to reduce the final size of the programs by providing the developer with general purpose functions.
+Its purpose is to check that the hardware responds correctly, i.e. if there is no image, something is wrong with the VDP. If there is no sound, something is wrong with the PSG. It also reduces the final size of the programs by providing the developer with general purpose functions.
 
 Additionally it also checks if an external EEPROM memory exists, if so, it executes its content. Think of it as if it were a media or cartridge.
 
