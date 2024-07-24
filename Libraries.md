@@ -21,5 +21,3 @@ music810.py -> for LPC810/812. I2C interface
 * Memory  
 [flash_spi.py](https://github.com/peterhinch/micropython_eeprom/blob/master/flash/flash_spi.py) -> for 25xxnnnn EEPROM / FLASH. SPI interface  
 [bdevice.py](https://github.com/peterhinch/micropython_eeprom/blob/master/bdevice.py) -> MicroPython drivers for memory chips. This file must be placed in the root of the internal memory of the microcontroller.
-
-⚠️ _When importing a library, please use absolute addresses, for example, instead of using “import my_library.py” use “import /lib/my_library.py”._
