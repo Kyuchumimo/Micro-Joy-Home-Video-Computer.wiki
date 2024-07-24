@@ -5,7 +5,7 @@ You can save all the libraries in this repository if you wish or only take the o
 
 The following is a list of the libraries by category, their interface and for which hardware they are intended for
 * Video  
-There are no libraries for video, since it is embedded in boot.py.  
+There are no libraries for video, since it is embedded in [boot.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/The-boot.py-file).  
 
 * Audio  
 [music76489.py](https://github.com/Kyuchumimo/micropython-sn76489/blob/main/music76489.py) -> for SN76489 + 74HC595. SPI interface  
