@@ -11,8 +11,8 @@ If you try to use notes above F-5, you will hear little or no tone. However, the
 Imagine that you have a waveform like the one shown below  
 ![sawtooth-og](https://github.com/user-attachments/assets/36fe68e6-cc02-4d98-8d04-e971ce1a0f62)
 
-To gain one more octave upward, you should flatten your waveform as shown below. This process must be done by hand. Furnace does not support this theory and I don't think he will ever support it for something so niche. You can repeat this process many times, but at the cost of losing half sample rate.  
-![sawtooth-squashed](https://github.com/user-attachments/assets/31ee8a57-e647-4e91-b326-59b74328a1df)
+To gain one more octave upward, you should flatten your waveform as shown below. Furnace does not support this theory automatically and I don't think he will ever support it for something so niche. This process must be done manually. Remember that Konami SCC waveforms must be 32 bytes long. You should go to WaveTools and in the text box where next is the Scale X button put 16, then press the button, now the waveform is 16 bytes long, copy and paste the text that contains the waveform to duplicate it and make it 32 bytes long and you are done. You can repeat this process many times, but at the cost of losing half sample rate.  
+![sawtooth-squashed](https://github.com/user-attachments/assets/d1e664e3-3d00-4f96-bc5a-de7c6a8a7bfb)
 
 I believe these limitations can be overlooked considering the benefits it offers:
 * Low cost best sound chip alternative (~ $0.5 USD)
