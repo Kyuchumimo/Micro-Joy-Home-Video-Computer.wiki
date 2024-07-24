@@ -1,10 +1,10 @@
 This software emulates AY-3-8910 and Konami SCC sound chips, however it does not work properly to date, so it is important to know its limitations in order to overcome them.
 
-* AY-3-8910 emulation
+* AY-3-8910 emulation  
 SoundCortex does not support AY-3-8910 envelopes.  
 Envelopes are a feature of the AY-3-8910 that allows tones to change their amplitude over time, avoiding having to use software to control the amplitude, which results in lower memory consumption, although this affects all audio channels. My advice is not to use envelopes.
 
-* Konami SCC emulation
+* Konami SCC emulation  
 SoundCortex only emulates a limited range of frequencies of the Konami SCC (G#--1 (G sharp, octave minus one) to F-5 (F, octave five)).  
 If you try to use notes above F-5, you will hear little or no tone. However, there is a trick to offset octaves.
 
