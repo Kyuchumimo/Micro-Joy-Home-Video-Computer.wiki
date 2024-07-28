@@ -23,7 +23,7 @@ To make a retro styled game, the whole process of creation takes place under som
 | Color | 16 color palette  |
 | Input | 2 gamepads / keyboard |
 | Sprites | 32 foreground sprites (chosen from 256 8x8 or 64 16x16) (only 4 visible at each scanline) |
-| Name table | 40x24 (text mode) or 32x24 tiles (graphics I and II mode) (chosen from 256 or 768 8x8) |
+| Name table | 40x24 (text mode) or 32x24 tiles (graphics mode) (chosen from 256 8x8) |
 | Sound | 3 channels (with envelopes) |
 | Code | Python 3.x compatible code for microcontrollers (MicroPython) |
 | Memory | 2/4/8/16MB Flash / 264KB of RAM / 16KB of VRAM |
