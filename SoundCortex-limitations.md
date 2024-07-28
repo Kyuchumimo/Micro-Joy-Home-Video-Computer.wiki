@@ -1,7 +1,11 @@
 This software emulates AY-3-8910 and Konami SCC sound chips, however it does not work properly to date, so it is important to know its limitations in order to overcome them.
 
 ### General
-* SoundCortex memory is not user-accessible/readable.  
+* SoundCortex has not implemented the reading of the registers / memory addresses of the sound chips.  
+_See:_  
+_https://github.com/toyoshim/SoundCortex/issues/9_  
+_https://github.com/toyoshim/SoundCortex/blob/master/src/PSG.c#L161_  
+_https://github.com/toyoshim/SoundCortex/blob/master/src/SCC.c#L108_  
 
 Like the VDP, in most cases there is no need to read the memory/registers of the tone generators. However, there are registers or memory addresses where bits need to be changed. such as AY-3-8910 register 7 mixer setting or Konami SCC memory address 0x988F on/off switch channel 1 to 5.  
 For these cases, it is necessary to read its byte and modify the bits we are interested in. If we do not read the byte previously, we will not know the state in which the memory or register is, so we will have to modify all the bits completely.  
