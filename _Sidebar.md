@@ -59,8 +59,9 @@
 [read_input](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/read_input)
 
 **Memory**  
+
 Troubleshooting  
-Video RAM  
+[Video RAM](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Video-RAM)  
 
 **Memory API**  
 [pmem](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/pmem)
