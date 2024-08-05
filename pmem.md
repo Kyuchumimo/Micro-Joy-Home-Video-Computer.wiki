@@ -1,5 +1,5 @@
 # pmem
-🧩 _This is a general-purpose memory-related function._  
+🧠 _This is a general-purpose memory-related function._  
 🧩 _This function depends on `json` MicroPython built-in module._  
 
 `pmem index -> val32` Retrieve value from persistent memory file
