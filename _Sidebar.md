@@ -29,7 +29,8 @@
 [vdp_sprite_set_position](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_sprite_set_position)  
 [vdp_text_wrap](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_text_wrap)  
 [set_write_address](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/set_write_address)  
-[write_byte_to_VRAM](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/write_byte_to_VRAM)
+[write_byte_to_VRAM](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/write_byte_to_VRAM)  
+[vdp_init](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_init)  
 
 **Audio**
 
