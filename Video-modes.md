@@ -5,7 +5,7 @@ The basic TMS9918 features 3 video modes
 
 This mode, as its name says, is designed to display text on screen. It does not support sprites and each pattern is 6x8 pixels but requires little memory space. Up to 40 columns are displayed in this mode.
 
-This mode is attractive for text adventures, text dialogs, instructions, lists, menus, etc.
+This mode is attractive for text adventures, text dialogs, messages, instructions, lists, menus, etc.
 
 * Graphics mode  
 ![graphics_mode](https://github.com/user-attachments/assets/9b70c0a8-2d87-4b79-9ee7-70f041f833e6)  
