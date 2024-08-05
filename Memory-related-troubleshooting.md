@@ -1,4 +1,4 @@
-* MemoryError: Memory allocation failed, allocationg (bytes) bytes  
+* MemoryError: Memory allocation failed, allocating (bytes) bytes  
 This error occurs when you try to store large amounts of data into a variable, but there is not enough space in the microcontroller's RAM.
 
 Every byte matters. It is important to know that the launcher saves the program in a variable to be executed, so it occupies space in RAM memory. VGM files for playing music also take up RAM space.
