@@ -60,7 +60,7 @@
 
 **Memory**  
 
-Troubleshooting  
+[Memory error related troubleshooting](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Memory-error-related-troubleshooting)  
 [Video RAM](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Video-RAM)  
 
 **Memory API**  
