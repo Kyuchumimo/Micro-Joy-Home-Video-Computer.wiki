@@ -3,7 +3,7 @@
 `vdp_init(mode, color=VDP_BLACK, big_sprites=False, magnify=False)`
 
 ## Parameters
-* **mode**: video mode. See: TODO
+* **mode**: video mode. See: [Video modes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Video-modes)
 * **color**: backdrop color. See: [Color palette](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Color-palette)
 * **big_sprites**: 8x8 or 16x16 sprite size select.
 * **magnify**: x2 sprite magnify option.
