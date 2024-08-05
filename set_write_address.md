@@ -3,7 +3,7 @@
 `set_write_address(address)`
 
 ## Parameters
-* **address**: 16k address space offset
+* **address**: 16k memory address space offset
 
 ## Description
 This function is used to point to a memory address in the VRAM of the TMS9918 in order to write data sequentially.
