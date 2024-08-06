@@ -19,6 +19,7 @@
 [TMS9918 VDP display modes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/TMS9918-VDP-display-modes)  
 [Color palette](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Color-palette)  
 [Video modes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Video-modes)  
+[Video adapters](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Video-adapters)  
 
 **Video API**  
 
