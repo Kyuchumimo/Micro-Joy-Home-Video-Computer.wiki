@@ -10,6 +10,12 @@ These devices usually come with composite video input and sometimes even compone
 
 I recommend this option, as these video processors were designed for this type of monitor in the first place. With them you will get the best video quality and experience.
 
+* **AV to USB video converter**  
+
+This device connects directly to a PC. When plugged in, 2 devices will appear, a camera and a microphone. It is available online or at local electronics stores. They are inexpensive
+
+To capture the audio and video I recommend using [Open Broadcaster Software (OBS)](https://obsproject.com/es/)
+
 * **AV to HDMI or YPbPr to HDMI**  
 
 These devices can be found in many shapes and sizes. You can find them in online stores and in local electronics stores. They convert the video and audio signal directly to HDMI ready to be connected to a modern TV or monitor. They usually require an external 5V power supply.
