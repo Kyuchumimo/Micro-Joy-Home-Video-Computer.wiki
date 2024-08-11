@@ -23,6 +23,6 @@ This mode is attractive for maps, statistical graphics, painting, pixel-art, etc
 
 Constants are always capitalized. These are some of them related to video modes:
 * VDP_MODE_G1
-* VDP_MODE_G2
+* VDP_MODE_G2 (unused)
 * VDP_MODE_MULTICOLOR
 * VDP_MODE_TEXT
