@@ -43,7 +43,7 @@ Map height
 * **0x1118: map screen color**  
 * **0x1119: Map Data**  
 If the option "Current Map Only" in the export settings is checked, this chunk will appear here.
-This chunk contains the TMS9918 graphics name table.
+This chunk contains the TMS9918 graphics name table (768 bytes).
 
 ⚠️ _Before exporting the binary, verify that you have a single 32x24 character map and that Expanded Character Set and Graphics 1 Color Mode are checked in the options tab._  
 _In the export settings check all boxes and cover the full range of characters and sprites._
