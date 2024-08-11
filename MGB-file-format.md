@@ -37,5 +37,5 @@ Map height
 If the option "Current Map Only" in the export settings is checked, this chunk will appear here.
 This chunk contains the TMS9918 graphics name table.
 
-⚠️ _Before exporting the binary, verify that your map is 32x24 in size and that Expanded Character Set is checked in the options tab._  
+⚠️ _Before exporting the binary, verify that your map is 32x24 in size and that Expanded Character Set and Graphics 1 Color Mode are checked in the options tab._  
 _In the export settings check all boxes and cover the full range of characters and sprites._
