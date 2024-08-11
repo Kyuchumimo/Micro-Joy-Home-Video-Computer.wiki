@@ -1,19 +1,19 @@
-**SDK**  
+- **SDK**  
 
 [Software toolchain](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Software-toolchain)  
 
-**Important system files**  
+- **Important system files**  
 
 [The boot.py file](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/The-boot.py-file)  
 [The main.py file](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/The-main.py-file)  
 [Libraries](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Libraries)  
 
-**MCU**  
+- **MCU**  
 
 [What is MicroPython?](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/What-is-MicroPython%3F)  
 [How to install MicroPython](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-install-MicroPython)
 
-**Video**  
+- **Video**  
 
 [TMS9918 compatible VDP parts](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/TMS9918-compatible-VDP-parts)  
 [TMS9918 VDP display modes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/TMS9918-VDP-display-modes)  
@@ -22,7 +22,7 @@
 [Video adapters](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Video-adapters)  
 [MGB file format](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/MGB-file-format)  
 
-**Video API**  
+- **Video API**  
 
 [vdp_set_bdcolor](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_set_bdcolor)  
 [vdp_print](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_print)  
@@ -35,7 +35,7 @@
 [write_byte_to_VRAM](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/write_byte_to_VRAM)  
 [vdp_init](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_init)  
 
-**Audio**
+- **Audio**
 
 [AY-3-8910 compatible PSG parts](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/AY%E2%80%903%E2%80%908910-compatible-PSG-parts)  
 [How to flash LPC810 or LPC812 MCU](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-flash-LPC810-or-LPC812-MCU)  
@@ -47,7 +47,7 @@
 [SoundCortex limitations](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/SoundCortex-limitations)  
 [VGM file format](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/VGM-file-format)  
 
-**Audio API**
+- **Audio API**
 
 [music.reset](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.reset)  
 [music.load_vgm](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.load_vgm)  
@@ -57,18 +57,18 @@
 [music.play_notes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.play_notes)  
 [sendCommand](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/sendCommand)  
 
-**Input**  
+- **Input**  
 
 [PISO shift register compatible gamepad parts](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/PISO-shift-register-compatible-gamepad)  
 
-**Input API**  
+- **Input API**  
 
 [read_input](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/read_input)
 
-**Memory**  
+- **Memory**  
 
 [Memory related troubleshooting](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Memory-related-troubleshooting)  
 [Video RAM](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Video-RAM)  
 
-**Memory API**  
+- **Memory API**  
 [pmem](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/pmem)
