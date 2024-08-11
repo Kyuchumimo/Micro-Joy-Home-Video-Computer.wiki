@@ -20,12 +20,12 @@ This chunk contains the TMS9918 graphics color table (32 bytes).
 This byte indicates the number of characters available from the Character Chunk. You can choose a range of characters to export in the export settings. The selection you have made affects this byte
 * **0x107: Character Chunk (2048 bytes)**  
 If the option "Include Character Data" in the export settings is checked, this chunk will appear here.
-This chunk contains the TMS9918 graphics pattern table.
+This chunk contains the TMS9918 graphics pattern table (2048 bytes).
 * **0x907: spriteCount**  
 This byte indicates the number of sprites available from the BIN_CHUNK_SPRITES chunk. You can choose a range of sprites to export in the export settings. The selection you have made affects this byte
 * **0x908: Sprite Chunk (2048 bytes)**  
 If the option "Include Sprite Data" in the export settings is checked, this chunk will appear here.
-This chunk contains the TMS9918 graphics sprite patterns.
+This chunk contains the TMS9918 graphics sprite patterns (2048 bytes).
 * **0x1108: BIN_MAP_HEADER_RESERVED1**  
 Reserved byte for Magellan use
 * **0x1109: BIN_MAP_HEADER_RESERVED2**  
