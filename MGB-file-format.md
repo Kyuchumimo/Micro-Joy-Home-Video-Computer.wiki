@@ -41,6 +41,7 @@ Map width
 * **0x1116: map rows as a byte pair**  
 Map height
 * **0x1118: map screen color**  
+This byte contains the backdrop color. The backdrop color can be selected from the screen ComboBox.
 * **0x1119: Map Data**  
 If the option "Current Map Only" in the export settings is checked, this chunk will appear here.
 This chunk contains the TMS9918 graphics name table (768 bytes).
