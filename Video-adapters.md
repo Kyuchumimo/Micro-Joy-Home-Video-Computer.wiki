@@ -12,7 +12,7 @@ I recommend this option, as these video processors were designed for this type o
 
 * **AV to USB video converter**  
 
-This device connects directly to a PC. When plugged in, 2 devices will appear, a camera and a microphone. It is available online or at local electronics stores. They are inexpensive
+This device connects directly to a PC. When plugged in, 2 devices will appear, a camera and a microphone. Supports composite video which is captured at 30 fps and stereo audio. It is available online or at local electronics stores. They are inexpensive
 
 To capture the audio and video I recommend using [Open Broadcaster Software (OBS)](https://obsproject.com/es/)
 
