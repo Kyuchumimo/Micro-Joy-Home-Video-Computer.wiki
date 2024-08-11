@@ -20,6 +20,7 @@
 [Color palette](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Color-palette)  
 [Video modes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Video-modes)  
 [Video adapters](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Video-adapters)  
+[MGB file format](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/MGB-file-format)  
 
 **Video API**  
 
