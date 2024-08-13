@@ -1,4 +1,4 @@
-🧩🖼️ _This is a general-purpose video-related function._  
+🧩🖼️ _This is a low-level video-related function._  
 
 `write_byte_to_VRAM(value)`
 
