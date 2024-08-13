@@ -6,7 +6,7 @@ To switch between assets, `vdp_sync` can be used to load contents from a asset t
 
 ## Parameters
 * **mask** : mask of sections you want to switch:
-```py
+```
 pattern table   = 1<<0 # 1
 sprite patterns = 1<<1 # 2
 name table      = 1<<2 # 4
