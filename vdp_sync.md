@@ -1,3 +1,5 @@
+🧩🧠 _This is a general-purpose memory-related function._  
+
 `vdp_sync(mask=0, bank=0)`
 
 To switch between assets, `vdp_sync` can be used to load contents from a asset to runtime.
