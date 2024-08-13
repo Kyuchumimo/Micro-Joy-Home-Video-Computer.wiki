@@ -72,4 +72,5 @@
 
 - **Memory API**  
 
-[pmem](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/pmem)
+[pmem](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/pmem)  
+[vdp_sync](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/vdp_sync)  
