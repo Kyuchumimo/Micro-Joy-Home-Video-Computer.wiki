@@ -15,7 +15,7 @@ name table      = 1<<2 # 4
 `0` - will switch all the sections
 `1 | 2 | 4` - will switch only `CHARACTERS`, `SPRITES` and `MAP` sections, for example
 
-* **bank** : asset (0..n)
+* **asset** : asset (0..n)
 
 ## Description
 
