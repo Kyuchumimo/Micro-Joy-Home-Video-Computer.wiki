@@ -7,13 +7,14 @@ To switch between assets, `vdp_sync` can be used to load contents from a asset t
 ## Parameters
 * **mask** : mask of sections you want to switch:
 ```
-pattern table   -> 1<<0
-sprite patterns -> 1<<1
-name table      -> 1<<2
+Colorset Chunk  -> 1<<0
+Character Chunk -> 1<<1
+Sprite Chunk    -> 1<<2
+Map Data        -> 1<<3
 ```
 
 `0` - will switch all the sections
-`1 | 2 | 4` - will switch only `CHARACTERS`, `SPRITES` and `MAP` sections, for example
+`1 | 2 | 4` - will switch only `COLORSET`, `CHARACTER` and `SPRITE` sections, for example
 
 * **asset** : asset (0..n)
 
