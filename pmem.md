@@ -18,4 +18,4 @@ This function allows you to save and retrieve data in one of 256 individual 32-b
 When writing a new value, the previous value is returned.
 
 ### Memory Persistence
-* ⚠️ pmem depends on the `_SAVEID` string. By default, this string is empty, so if you try to save a value without having declared `_SAVEID`, the software will crash and throw an error.
+* ⚠️ pmem depends on the `SAVEID` string. By default, this string is empty, so if you try to save a value without having declared `SAVEID`, the software will crash and throw an error.
