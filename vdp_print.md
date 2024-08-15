@@ -8,7 +8,7 @@
 * **y**: y coordinate for printing the text.
 
 ## Description
-This function will draw text to the screen using the pattern table (tile set) as the font. Tile #0 is used for ASCII code 0, #1 for code 1 and so on. The character 'A' has the ASCII code 65 so will be drawn using the tile with tile #65.
+This function will draw text to the screen using the pattern table (character set) as the font. Tile #0 is used for ASCII code 0, #1 for code 1 and so on. The letter 'A' has the ASCII code 65 so will be drawn using the character with character #65.
 
 This function only prints text in upper case.
 
