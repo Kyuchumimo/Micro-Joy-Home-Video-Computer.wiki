@@ -10,7 +10,7 @@ This function sends commands to the WT588D via one-wire serial port control mode
 
 ⚠️ _Note: Since the WT588D is an optional hardware component, this function requires importing the library, defining the pins and creating an object to use it._
 
-```
+```py
 import wt588d
 
 rstPin = Pin(29)
