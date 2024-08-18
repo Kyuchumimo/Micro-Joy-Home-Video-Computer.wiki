@@ -1,6 +1,6 @@
 🧩🔊 _This is a specific-purpose audio-related function._
 
-`voice.Send_threelines(addr)`
+`voice.send_threelines(addr)`
 
 ## Parameters
 * **addr**: three-wire serial port control command to WT588D (0x00~0xFF).
