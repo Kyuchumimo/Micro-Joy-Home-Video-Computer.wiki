@@ -56,7 +56,7 @@
 [music.play_freq](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.play_freq)  
 [music.play_notes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.play_notes)  
 [voice.send_threelines](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/voice.send_threelines)  
-[voice.Send_oneline](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/voice.Send_oneline)  
+[voice.send_oneline](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/voice.send_oneline)  
 
 - **Input**  
 
