@@ -1,12 +1,25 @@
-🧩🔊 _This is a general-purpose audio-related function._
+🧩🔊 _This is a specific-purpose audio-related function._
 
-`sendCommand(command)`
+`voice.threelines(addr)`
 
 ## Parameters
-* **command**: SPI bit banging to WT588D (0x00 to 0xFF).
+* **addr**: three-wire serial port control command to WT588D (0x00 to 0xFF).
 
 ## Description
-This function sends commands to the WT588D. These commands can do things like play a sound, adjust the volume, stop playback, etc.
+This function sends commands to the WT588D via three-wire serial port control mode. These commands can do things like play a sound, adjust the volume, stop playback, etc.
+
+⚠️ _Note: Since the WT588D is an optional hardware component, this function requires importing the library, defining the pins and creating an object to use it._
+
+```
+import wt588d
+
+rstPin = Pin(29)
+sdaPin = Pin(26)
+sclPin = Pin(28)
+csPin = Pin(27)
+
+voice = wt588d.WT588D(rstPin, sdaPin, sclPin, csPin)
+```
 
 |Command code|Function|Description|
 |-|-|-|
