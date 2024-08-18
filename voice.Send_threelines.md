@@ -34,7 +34,7 @@ voice = wt588d.WT588D(rstPin, sdaPin, sclPin, csPin)
 |0xE0~0xE7|Volume adjustment|8 volumes can be adjusted, 0xE0 is minimum volume, and 0xE7 is the largest volume when working or standby.|
 |0xE8~0xF1|NOT USED||
 |0xF2|Cycle play|The current voice addresses can be recycled when working.|
-|0xF3~F4|NOT USED||
+|0xF3~0xF4|NOT USED||
 |0xF5|Enter I/O extend output|In the regular three-line serial port mode, send the command can enter the extend output status of I/O port|
 |0xF6|Exit I/O extend output|In the extend output status of I/O port, send the command can enter regular three-line serial port mode|
-|0xF7~FF|NOT USED||
+|0xF7~0xFF|NOT USED||
