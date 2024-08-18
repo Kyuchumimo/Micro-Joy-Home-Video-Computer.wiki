@@ -45,7 +45,7 @@
 [WT588D](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/WT588D)  
 [Clock sources](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Clock-sources)  
 [SoundCortex limitations](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/SoundCortex-limitations)  
-[VGM file format](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/VGM-file-format)  
+[VGM file format](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/VGM-file-format)   
 
 - **Audio API**
 
@@ -56,6 +56,7 @@
 [music.play_freq](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.play_freq)  
 [music.play_notes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/music.play_notes)  
 [voice.threelines](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/voice.threelines)  
+[voice.Send_oneline](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/voice.Send_oneline)  
 
 - **Input**  
 
