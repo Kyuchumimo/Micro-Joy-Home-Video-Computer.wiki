@@ -12,6 +12,7 @@ There are no libraries for video, since it is embedded in [boot.py](https://gith
 musicavray.py -> for ATmega8/48/88/168/328. UART interface  
 musicz284.py -> for YMZ284 + 74HC595. SPI interface  
 music810.py -> for LPC810/812. I2C interface  
+wt588d.py -> for WT588D. Three-wire serial port control mode or One-wire serial port control mode  
 
 * IO  
 [sr74hc595_spi.py](https://github.com/mcauser/micropython-74hc595/blob/master/src/sr74hc595_spi.py) -> for 74HC595. SPI interface  
