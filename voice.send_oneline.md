@@ -1,6 +1,6 @@
 🧩🔊 _This is a specific-purpose audio-related function._
 
-`voice.Send_oneline(addr)`
+`voice.send_oneline(addr)`
 
 ## Parameters
 * **addr**: one-wire serial port control command to WT588D (0x00~0xFF).
