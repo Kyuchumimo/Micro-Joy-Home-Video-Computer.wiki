@@ -3,7 +3,7 @@
 `voice.Send_oneline(addr)`
 
 ## Parameters
-* **addr**: one-wire serial port control command to WT588D (0x00 to 0xFF).
+* **addr**: one-wire serial port control command to WT588D (0x00~0xFF).
 
 ## Description
 This function sends commands to the WT588D via one-wire serial port control mode. These commands can do things like play a sound, adjust the volume, stop playback, etc.
