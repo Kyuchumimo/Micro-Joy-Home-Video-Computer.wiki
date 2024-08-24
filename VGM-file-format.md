@@ -24,10 +24,6 @@ The port parameter can have 6 possible values, which correspond to a function of
 
 Knowing this, we can map the ports to the corresponding memory address by offsetting.
 
-Another optimization that can be done is to remove all 0x94 commands (`0x94 ss : DAC Stream Control Write: Stop Stream`)  
-I really have no idea why Furnace exports these commands. It's just garbage that does nothing and ends up making the files heavier.  
-https://github.com/tildearrow/furnace/issues/2072
-
 We can also remove the GD3 tag. This contains information about the name, author, album, system and the software used to export the file. This can be left out, it doesn't affect anything if we remove it.
 
 Another important change that I see necessary is to replace the mixer commands by volume commands, since the only thing they do is to complicate everything more.
