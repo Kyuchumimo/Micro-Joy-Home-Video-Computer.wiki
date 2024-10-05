@@ -19,5 +19,3 @@ When writing a new value, the previous value is returned.
 
 ### Memory Persistence
 * ⚠️ pmem depends on the `SAVEID` string. By default, this string is empty, so if you try to save a value without having declared `SAVEID`, the software will crash and throw an error.
-
-* If no file extension is provided to the `SAVEID`, the save file will be hidden from the Thonny's file browser. This is useful if you do not want a save file to be easily modified by the user.
