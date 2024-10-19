@@ -37,6 +37,7 @@
 
 - **Audio**
 
+[Music related troubleshooting](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Music-related-troubleshooting)  
 [AY-3-8910 compatible PSG parts](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/AY%E2%80%903%E2%80%908910-compatible-PSG-parts)  
 [How to flash LPC810 or LPC812 MCU](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-flash-LPC810-or-LPC812-MCU)  
 [How to flash ATmega8, ATmega48, ATmega88, ATmega168 or ATmega328](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-flash-ATmega8,-ATmega48,-ATmega88,-ATmega168-or-ATmega328)  
