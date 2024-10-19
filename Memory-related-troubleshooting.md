@@ -9,4 +9,4 @@ I am also thinking of using a microcontroller with more RAM in the future such a
 - OSError: [Errno 1] EPERM  
 This happens because you have tried to use the [pmem](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/pmem) function to save data, but the `SAVEID` string is empty.
 
-You must assign a string type data to `SAVEID` for pmem to work.
+You must assign a string type data to `SAVEID` for pmem to work. `SAVEID` is the name of the save file. Optionally you can add a file extension
