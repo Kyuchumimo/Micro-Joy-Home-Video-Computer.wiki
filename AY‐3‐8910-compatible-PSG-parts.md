@@ -1,6 +1,6 @@
 The following list of parts are compatible with the AY-3-8910:
 
-* General Instruments / Microchip
+- General Instruments / Microchip
 
 |Model|Package type|Features|
 |-|-|-|
@@ -12,7 +12,7 @@ The following list of parts are compatible with the AY-3-8910:
 |AY-3-8917|DIP36| |
 |AY-3-8930|DIP40|* The pulse width can be changed from square to four other duty cycles.  * There are three independent envelope generators, one for each channel.  * The amplitude control is more accurate (5 bit instead of 4 bit).  * The tone period setting is more accurate (16 bit vs 12 bit).  * The noise period setting is more accurate (8 bit vs 5 bit).  * The noise tone can be changed by applying an AND and OR mask to the output. * The function of the BC2 pin is changed (it is ignored and assumed to be 0 regardless of the pin state). |
 
-Yamaha
+- Yamaha
 
 |Model|Package type|Features|
 |-|-|-|
@@ -22,30 +22,31 @@ Yamaha
 |YMZ285|DIP28|* IO parallel ports A and B removed. * Built-in PCM. * All tree audio channels are mixed into a single sound output. PCM channel has its own audio output. |
 |YMZ294|DIP18|* IO parallel ports A and B removed. * All tree audio channels are mixed into a single sound output. |
 
-Toshiba
+- Toshiba
 
 |Model|Package type|Features|
 |-|-|-|
 |T7766A|DIP40| |
 
-Windbond
+- Windbond
+
 |Model|Package type|Features|
 |-|-|-|
 |T7766A|DIP40| |
 
-JFC
+- JFC
 
 |Model|Package type|Features|
 |-|-|-|
 |95101|DIP40| |
 
-File
+- File
 
 |Model|Package type|Features|
 |-|-|-|
 |KC89C72|DIP40| |
 
-Alternatives
+- Alternatives
 
 |Model|Package type|Features|
 |-|-|-|
