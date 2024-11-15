@@ -30,17 +30,17 @@
 |X|22|
 |Y|35|
 |Z|1A|
-|0|45 or 70|
-|1|16 or 69|
-|2|1E or 72|
-|3|26 or 7A|
-|4|25 or 6B|
-|5|2E or 73|
-|6|36 or 74|
-|7|3D or 6C|
-|8|3E or 75|
-|9|46 or 7D|
-|MINUS|4E or 7B|
+|0|45 or 70 (numpad)|
+|1|16 or 69 (numpad)|
+|2|1E or 72 (numpad)|
+|3|26 or 7A (numpad)|
+|4|25 or 6B (numpad)|
+|5|2E or 73 (numpad)|
+|6|36 or 74 (numpad)|
+|7|3D or 6C (numpad)|
+|8|3E or 75 (numpad)|
+|9|46 or 7D (numpad)|
+|MINUS|4E or 7B (numpad)|
 |EQUALS|55|
 |LEFTBRACKET|54|
 |RIGHTBRACKET|5B|
@@ -50,10 +50,10 @@
 |GRAVE|0E|
 |COMMA|41|
 |PERIOD|49|
-|SLASH|4A or E04A|
+|SLASH|4A or E04A (numpad)|
 |SPACE|29|
 |TAB|0D|
-|RETURN|5A or E05A|
+|RETURN|5A or E05A (numpad)|
 |BACKSPACE|66|
 |DELETE|E071|
 |INSERT|E070|
