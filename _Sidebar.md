@@ -62,6 +62,7 @@
 - **Input**  
 
 [PISO shift register compatible gamepad parts](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/PISO-shift-register-compatible-gamepad)  
+[PS2 keyboard scancodes](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/PS2-keyboard-scancodes)  
 
 - **Input API**  
 
