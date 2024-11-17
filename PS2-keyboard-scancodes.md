@@ -1,4 +1,4 @@
-⚠️ _Scancodes mentioned here are in hexadecimal_
+⚠️ _Note: Scancodes mentioned here are in hexadecimal_
 
 *** KEYCODES ***
 
