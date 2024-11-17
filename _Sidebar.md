@@ -67,6 +67,7 @@
 - **Input API**  
 
 [read_input](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/read_input)
+[kb_sm.get](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/kb_sm.get)
 
 - **Memory**  
 
