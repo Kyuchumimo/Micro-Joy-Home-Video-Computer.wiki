@@ -47,6 +47,7 @@
 [Clock sources](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Clock-sources)  
 [SoundCortex limitations](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/SoundCortex-limitations)  
 [VGM file format](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/VGM-file-format)   
+[WT588D's BUSY output](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/WT588D's-BUSY-output)  
 
 - **Audio API**
 
