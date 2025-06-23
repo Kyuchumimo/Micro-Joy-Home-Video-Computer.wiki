@@ -3,7 +3,7 @@
 `kb_sm.get() -> scancode`
 
 ## Description
-This function is different from others. It is used to return scancodes from an PC-AT / PS/2 keyboard. When called, it will interrupt everything until a key is pressed. Because of this, this function is only suitable for action-reaction games.
+This function is different from others. It is used to return scancodes from an PC-AT / PS/2 keyboard. When called, it will interrupt everything until a key is pressed. Because of this, this function is only suitable for Turn-Based games.
 
 You can use interrupts, a new thread or a Programmable I/O to perform another task while this function is busy waiting for a key press or key release.
 
