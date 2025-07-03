@@ -28,8 +28,6 @@ We can also remove the GD3 tag. This contains information about the name, author
 
 Another important change that I see necessary is to replace the mixer commands by volume commands, since the only thing they do is to complicate everything more.
 
-⚠️ _NOTE: When exporting a VGM file from Furnace, please use version 1.61 or lower, because from version 1.70 onwards, an extra header is introduced in the format, which makes the final file heavier._
-
 expect soon to find a tool in this repository that optimizes VGM files to be compatible with this system.
 
 ## Header
