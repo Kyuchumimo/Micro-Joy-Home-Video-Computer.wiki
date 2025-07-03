@@ -2,7 +2,7 @@
 
 `vdp_sync(mask=0, asset=0)`
 
-To switch between assets, `vdp_sync` can be used to load contents from a asset to runtime.
+To switch between assets, `vdp_sync` can be used to load contents from an asset to runtime.
 
 ## Parameters
 * **mask** : mask of sections you want to switch:
