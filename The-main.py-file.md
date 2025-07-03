@@ -7,7 +7,7 @@ You can navigate in and out of other folders with it.
 
 The launcher only runs programs with .py extension. If you try to run a program that does not have this extension, you are likely to get an error.
 
-If the program terminates successfully, you will return to this screen, but the program must be designed for it, for example with an exit option in a menu that changes the loop condition, or break argument inside that makes the infinite loop terminate after certain conditions or actions. If the program just runs infinitely, you can use the reset (RUN) button to restart the computer and run a different program.
+If the program finishes successfully, the computer will reset (essentially clearing all memory) and return to this screen, but the program must be designed for it, for example with an exit option in a menu that changes the loop condition, or break argument inside that makes the infinite loop terminate after certain conditions or actions. If the program just runs infinitely, you can use the reset (RUN) button to restart the computer and run a different program.
 
 If an error occurs during program execution, a red screen will appear showing the error.
 
