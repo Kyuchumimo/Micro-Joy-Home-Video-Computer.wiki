@@ -1,4 +1,4 @@
-MGB is the file format that Magellan exports containing binary data.
+MGB is the file format that [Magellan](https://github.com/Rasmus-M/magellan) exports containing binary data.
 
 * **0x00: BIN_HEADER_MAG**  
 MG
