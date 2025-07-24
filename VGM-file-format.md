@@ -66,7 +66,7 @@ The following is a list of the fields in which music libraries are interested in
 * **0x00: "Vgm " ident**  
 This field is an identifier. This field indicates that the file is indeed a VGM type file. Music libraries check this field. If the check fails, the library will throw an error.
 * **0x08: Version**  
-This field indicates the version of the VGM file specification. Music libraries check if the version is equal or lower than v1.61. If the check fails, the library will throw an error.
+This field indicates the version of the VGM file specification. Music libraries check if the version is equal to v1.71. If the check fails, the library will throw an error.
 * **0x1C: Loop offset**  
 The value of this field is relative to the field address.  
 If your music contains a loop, this field will contain data, otherwise 0 if no loop.  
