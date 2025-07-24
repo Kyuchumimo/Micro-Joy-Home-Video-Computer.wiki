@@ -28,7 +28,8 @@ We can also remove the GD3 tag. This contains information about the name, author
 
 Another important change that I see necessary is to replace the mixer commands by volume commands, since the only thing they do is to complicate everything more.
 
-expect soon to find a tool in this repository that optimizes VGM files to be compatible with this system.
+A tool that optimizes VGM files to make them compatible with the system can be found in this same repository.  
+See: [tools/VGM-OPTI.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/blob/main/tools/VGM-OPTI.py)
 
 ## Header
 Depending on the version of VGM and the program where you export the file, the size of the header may be different.  
