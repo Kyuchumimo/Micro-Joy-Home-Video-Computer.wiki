@@ -1,7 +1,7 @@
 ![micro_joy_hvc_logo](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/assets/74131798/f76a31e4-b5c8-45fa-8001-f334ab008196)
 
 # Micro Joy Home Video Computer
-Micro Joy Home Video Computer is a hardware-based and free and open source software (FOSS) setup for a DIY retro styled home computer similar to TIC-80.
+Micro Joy Home Video Computer is a hardware-based and free and open source software (FOSS) setup for a DIY retro styled home computer.
 
 This home computer must meet the following minimum requirements:
 * MCU: RP2040 with MicroPython
