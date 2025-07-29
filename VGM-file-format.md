@@ -72,6 +72,6 @@ The value of this field is relative to the field address.
 If your music contains a loop, this field will contain data, otherwise 0 if no loop.  
 This field is used to indicate where the music loop is located.
 * **0x74: AY8910 clock**  
-This field indicates the clock frequency in hertz of the AY-3-8910 audio chip. If the value is different from 1789772 Hz, the check will fail and the library will throw an error.
+This field indicates the clock frequency in hertz of the AY-3-8910 audio chip. If the value is different from 1789772, the check will fail and the library will throw an error.
 * **0x9C: K051649 clock**  
-This field indicates the clock frequency in hertz of the K051649 (Konami SCC) audio chip. If the value is different from 1789772 Hz or 0 if there is no K051649 (Konami SCC) chip used, the check will fail and the library will throw an error.
+This field indicates the clock frequency in hertz of the K051649 (Konami SCC) audio chip. If bit 31 is set it is a K052539 (Konami SCC+). If the value is different from 1789772 or 2149273420 or 0 (if there is no Konami SCC/SCC+ chip used), the check will fail and the library will throw an error.
