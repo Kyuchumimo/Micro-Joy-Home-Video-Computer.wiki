@@ -1,6 +1,6 @@
 This software emulates AY-3-8910 and Konami SCC sound chips, however it does not work properly to date, so it is important to know its limitations in order to overcome them.
 
-### General
+## General
 * SoundCortex has not implemented the reading of the registers / memory addresses of the sound chips.  
 _See:_  
 _https://github.com/toyoshim/SoundCortex/issues/9_  
@@ -11,15 +11,15 @@ Like the VDP, in most cases there is no need to read the memory/registers of the
 For these cases, it is necessary to read its byte and modify the bits we are interested in. If we do not read the byte previously, we will not know the state in which the memory or register is, so we will have to modify all the bits completely.  
 The solution would be that by means of software, if data is written to these registers or memory addresses, the data should be kept in a variable in the music library itself or in a global variable.
 
-### AY-3-8910 emulation  
+## AY-3-8910 emulation  
 * SoundCortex does not support AY-3-8910 envelopes.  
 _See: https://github.com/toyoshim/SoundCortex/issues/2_  
 
 Envelopes are a feature of the AY-3-8910 that allows tones to change their amplitude over time, avoiding having to use software to control the amplitude, which results in lower memory consumption, although this affects all audio channels.  
 My advice is not to use envelopes, since amplitude changes can be emulated by software with the help of instruments within Furnace program.
 
-### Konami SCC emulation  
-* SoundCortex only emulates a limited range of frequencies of the Konami SCC (G#--1 (G sharp, octave minus one) to F-5 (F, octave five)).  
+## Konami SCC+ emulation  
+* SoundCortex only emulates a limited range of frequencies of the Konami SCC+ (G#--1 (G sharp, octave minus one) to F-5 (F, octave five)).  
 _See: https://github.com/toyoshim/SoundCortex/issues/7_  
 
 If you try to use notes above F-5, you will hear little or no tone. However, there is a trick to offset octaves.
