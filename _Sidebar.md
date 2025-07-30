@@ -74,6 +74,7 @@
 
 [Memory related troubleshooting](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Memory-related-troubleshooting)  
 [Video RAM](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/Video-RAM)  
+[How to write to an external memory](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-write-to-an-external-memory)  
 
 - **Memory API**  
 
