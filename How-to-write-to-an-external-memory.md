@@ -6,7 +6,7 @@ Flashing is useful for saving your programs or data to a medium or for writing a
 There are two ways to access external memory: via byte-level access or via virtual filesystem access.
 
 ## Byte-level access  
-With byte-level access, you have access to the entire memory space and can read and write bytes in the same way you would with bytearrays. This method is useful for writing a disk image, binary file, or ROM to external memory.  
+With byte-level access, you have access to the entire memory space and can read and write bytes in the same way you would with bytearrays. This method is useful for writing raw data, such as a disk image, binary file, or ROM, to external memory.  
 A tool for this task can be found in this same repository. see: [tools/wt588d_flash.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/blob/main/tools/wt588d_flash.py)
 
 To write a binary to external memory, you must upload the binary within the development board virtual filesystem. If the binary is too large for the internal memory of the development board, you can use and mount another external memory to the development board virtual filesystem like an SD card as shown below in the “Virtual filesystem access” section.
@@ -20,7 +20,7 @@ With virtual file system access, you can create, upload, move, rename, and delet
 
 First, you must mount the external memory so that it is accessible to the virtual file system. Once this is done, the external memory should appear as a new folder corresponding to the medium (The naming convention is "sd" for SD card, "fl_ext" for FLASH, "eeprom" for EEPROM, "fram" for FRAM and "ram" for SPIRAM. Alternatively, you can name the devices as you see fit). Remember to use the refresh option if you do not see the aforementioned folder.
 
-## Thonny's File explorer
+### Thonny's File explorer
 To view the file system in Thonny, simply go to the “View” tab and select the “Files” option. A column will then appear on the left side of the window showing the files on your personal computer at the top and your development board at the bottom, where you can manage them.
 
 ![Image](https://github.com/user-attachments/assets/06213bd8-4f43-4814-ba5a-edee743a52f5)
