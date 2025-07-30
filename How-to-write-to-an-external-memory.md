@@ -14,7 +14,7 @@ To write a binary to external memory, you must upload the binary within the deve
 The tool is programmed to use SD cards by default, but you can use any medium. Just import the libraries to the corresponding medium, its pinout, and the path of the binary to be written in the `filename` variable, run the script, and after a few seconds it will be finished.
 
 ## Virtual filesystem access  
-⚠️ _If the medium is blank, you must first format it before mounting so that it is compatible with the development board virtual filesystem. Use the FAT12/16/32 format for SD cards and the littlefs v2 format for FLASH, EEPROM, FRAM, and SPIRAM memory types.
+⚠️ _If the medium is blank, you must first format it before mounting so that it is compatible with the development board virtual filesystem. Use the FAT12/16/32 format for SD cards and the littlefs v2 format for FLASH, EEPROM, FRAM, and SPIRAM memory types._
 
 With virtual file system access, you can create, upload, move, rename, and delete files and directories on external memory as if it were a mass storage device. This is useful for writing all types of files, including audio, images, documents, videos, programs, etc.
 
