@@ -7,7 +7,7 @@ There are two ways to access external memory: via byte-level access or via virtu
 
 ## Byte-level access  
 With byte-level access, you have access to the entire memory space and can read and write bytes in the same way you would with bytearrays. This method is useful for writing raw data, such as a disk image, binary file, or ROM, to external memory.  
-A tool for this task can be found in this same repository. see: [tools/wt588d_flash.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/blob/main/tools/wt588d_flash.py)
+A tool for this task can be found in this same repository. See: [tools/wt588d_flash.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/blob/main/tools/wt588d_flash.py)
 
 To write a binary to external memory, you must upload the binary within the development board virtual filesystem. If the binary is too large for the internal memory of the development board, you can use and mount another external memory to the development board virtual filesystem like an SD card as shown below in the “Virtual filesystem access” section.
 
