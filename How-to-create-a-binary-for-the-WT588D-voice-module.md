@@ -15,10 +15,13 @@ To open this window, go to “Operation” and select the “Options” option. 
 The library offered in this repository is only compatible with one-line serial mode and three-line serial modes. See: [lib/wt588d.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/blob/main/lib/wt588d.py). The difference between the two is the number of pins required to establish communication, the time requirements, and the power consumption during operation, with the three-line serial mode being the better of the two. Due to the limited number of pins available on the Raspberry Pi Pico development board, not all WT588D models are compatible with three-line serial mode, and software must maintain pinout consistency, so one-line serial mode is preferable.
 
 * Sound Output  
-The WT588D has two audio output modes: PWM and DAC. PWM is designed to directly drive 0.5W-8Ω speakers while DAC is designed to be used in conjunction with audio amplifiers. Since WT588D must be mixed with the AY-3-8910 tone generator, DAC is preferable.
+The WT588D has two audio output modes: PWM and DAC. PWM is designed to directly drive 0.5W-8Ω speakers, while DAC delivers an analog signal with 13-bit resolution that can range from 0 to 3V. This DAC signal is not suitable for use in audio equipment, as the voltage range is too high and could damage it. For this reason, PWM is preferable.
 
 * Busy Mode  
 This option is at the discretion of the software developer. The BUSY pin changes to the corresponding state 32 ms after a voice address has been called.
+
+* Pull High Resistor  
+This option enables the internal pull-up resistors of the WT588D on pins P03, P02, P01, and P00. This option is only useful for control modes in which these inputs are operated with push buttons and nothing else, or if for some reason these pins become disconnected, which is known as a floating state input, since touching the pins with your bare hands can actually trigger commands by accident if this option is not enabled and there are no external pull-up resistors.
 
 * FLASH size  
 This option is located in the main window of the program in an options menu. You can choose between different flash memory sizes ranging from 2 Mbit up to 32 Mbit. The Flash memory incorporated in the module comes in SOP-8 packaging. On it, you will see the model number engraved, which should start with 25 (SPI Interface Flash), followed by one or two letters and then two or three more numbers. These last numbers denote the size of the Flash memory, where "20" is for 2 Mbit, "40" for 4 Mbit, "80" for 8 Mbit, "16" for 16 Mbit, and finally "32" for 32 Mbit.
