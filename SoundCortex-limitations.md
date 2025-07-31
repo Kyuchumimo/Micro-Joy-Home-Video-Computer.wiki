@@ -18,6 +18,12 @@ _See: https://github.com/toyoshim/SoundCortex/issues/2_
 Envelopes are a feature of the AY-3-8910 that allows tones to change their amplitude over time, avoiding having to use software to control the amplitude, which results in lower memory consumption, although this affects all audio channels.  
 My advice is not to use envelopes, since amplitude changes can be emulated by software with the help of instruments within Furnace program.
 
+* AY-3-8910 is louder than it should be.  
+![Image](https://github.com/user-attachments/assets/13c923c0-0099-42d2-b192-106077c3ee29)
+
+It is estimated that the emulation of the AY-3-8910 chip could be x1.4 times louder than it should be and becoming more prominent at higher volume values. Fortunately, Furnace has a mixer feature where you can compensate for the audio volume of each chip individually and get an idea of how it really sounds.  
+![Image](https://github.com/user-attachments/assets/04f39f60-5993-454a-9be4-e7c4f253238a)
+
 ## Konami SCC+ emulation  
 * SoundCortex only emulates a limited range of frequencies of the Konami SCC+ (G#--1 (G sharp, octave minus one) to F-5 (F, octave five)).  
 _See: https://github.com/toyoshim/SoundCortex/issues/7_  
