@@ -26,4 +26,4 @@ To make a retro styled game, the whole process of creation takes place under som
 | Name table | 40x24 (text mode) or 32x24 characters (graphics mode) (chosen from 256 8x8) |
 | Sound | 3 square or noise channels + 5 wavetable channels (using [SoundCortex](https://github.com/toyoshim/SoundCortex)) |
 | Code | Python 3.x compatible code for microcontrollers (MicroPython) |
-| Memory | 2/4/8/16MB Flash / 264KB of RAM / 16KB of VRAM |
+| Memory | 2/4/8/16MB Flash / 264KB RAM / 16KB VRAM |
