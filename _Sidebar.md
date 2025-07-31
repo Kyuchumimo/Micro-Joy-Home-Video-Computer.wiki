@@ -48,6 +48,7 @@
 [SoundCortex limitations](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/SoundCortex-limitations)  
 [VGM file format](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/VGM-file-format)   
 [WT588D's BUSY output](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/WT588D's-BUSY-output)  
+[How to create a binary for the WT588D voice module](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/How-to-create-a-binary-for-the-WT588D-voice-module)  
 
 - **Audio API**
 
