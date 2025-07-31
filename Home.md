@@ -10,7 +10,7 @@ This home computer must meet the following minimum requirements:
 * INPUT: Parallel In Serial Out (PISO) Shift Register based gamepad
 
 These components can be upgraded in the future if desired to improve their capabilities. The ideal hardware setup consists of the following components:
-* MCU: RP2040 with MicroPython
+* MCU: RP2350 with MicroPython
 * AUDIO: AY-3-8910 Programmable Sound Generator (PSG) + Konami SCC+ emulation with LPC810/812 via [SoundCortexLPC](https://github.com/toyoshim/SoundCortexLPC) + Waytronic WT588D Voice module
 * VIDEO: SEGA Master System 315-5124/315-5246 Video Display Processor (VDP)
 * INPUT: x2 Parallel In Serial Out (PISO) Shift Register based gamepad + PS/2 Keyboard
