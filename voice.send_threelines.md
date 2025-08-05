@@ -1,3 +1,4 @@
+⚠️ _This control mode has one drawback: it should not be used within 23 ms after BUSY changes state, otherwise the command sent will be ignored. This is documented in the datasheet and is true. Preferably use the one-wire serial port control mode. See [voice.send_oneline](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/wiki/voice.send_oneline)_  
 🧩🔊 _This is a specific-purpose audio-related function._
 
 `voice.send_threelines(addr)`
