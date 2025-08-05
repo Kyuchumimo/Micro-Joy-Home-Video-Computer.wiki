@@ -1,3 +1,4 @@
+```
 0x00002 : Control Mode
           0x02: One-Wire Serial Port
           0x03: Three-Wire Serial Port
@@ -301,3 +302,4 @@
 0x15B10~0x15C0F : Voice group 217
 0x15C10~0x15D0F : Voice group 218
 0x15D10~0x15E0A : Voice group 219
+```
