@@ -83,7 +83,7 @@
 0x00120 : 3X8 matrix key control mode Key23 voice address
 0x00121 : 3X8 matrix key control mode Key24 voice address
 0x00130~0x0022F : Voice group 0
-                    Each voice in the group will occupy 3 bytes here, so technically you can assign up to 85 voices per group.
+                    Each voice in the group will occupy 3 bytes here, so you can assign up to 85 voices.
 0x00230~0x0032F : Voice group 1
 0x00330~0x0042F : Voice group 2
 0x00430~0x0052F : Voice group 3
