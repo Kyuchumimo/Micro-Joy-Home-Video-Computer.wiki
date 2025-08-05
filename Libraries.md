@@ -1,7 +1,8 @@
-Libraries are important, since they allow to interact with the hardware through the use of functions, thus reducing the size and complexity of the code.  
 ⚠️ _Library files must be stored in /lib in the internal memory of the microcontroller._  
 
-You can save all the libraries in this repository if you wish or only take the ones you need.
+Libraries are important, since they allow to interact with the hardware through the use of functions, thus reducing the size and complexity of the code.  
+
+You can save all the libraries of this repository if you wish or only take the ones you need.
 
 The following is a list of the libraries by category, their interface and for which hardware they are intended for
 * Video  
@@ -20,5 +21,11 @@ wt588d.py -> for WT588D. Three-wire serial port control mode or One-wire serial 
 [pcf8574.py](https://github.com/mcauser/micropython-pcf8574) -> for pcf8574. I2C interface  
 
 * Memory  
-[flash_spi.py](https://github.com/peterhinch/micropython_eeprom/blob/master/flash/flash_spi.py) -> for 25xxnnnn EEPROM / FLASH. SPI interface  
+[flash_spi.py](https://github.com/peterhinch/micropython_eeprom/blob/master/flash/flash_spi.py) -> for 25xxnnnn FLASH. SPI interface  
+[eeprom_spi.py](https://github.com/peterhinch/micropython_eeprom/blob/master/eeprom/spi/eeprom_spi.py) -> for 25xxnnnn EEPROM. SPI interface  
+[eeprom_i2c.py](https://github.com/peterhinch/micropython_eeprom/blob/master/eeprom/i2c/eeprom_i2c.py) -> for 24xxnnnn EEPROM. I2C interface  
+[fram_spi.py](https://github.com/peterhinch/micropython_eeprom/blob/master/fram/fram_spi.py) -> for FRAM. SPI interface  
+[fram_i2c.py](https://github.com/peterhinch/micropython_eeprom/blob/master/fram/fram_i2c.py) -> for FRAM. I2C interface  
+[spiram.py](https://github.com/peterhinch/micropython_eeprom/blob/master/spiram/spiram.py) -> for 23xxnnnn SRAM. SPI interface  
+[sdcard.py](https://github.com/micropython/micropython-lib/blob/master/micropython/drivers/storage/sdcard/sdcard.py) -> for SD cards. SPI interface   
 [bdevice.py](https://github.com/peterhinch/micropython_eeprom/blob/master/bdevice.py) -> MicroPython drivers for memory chips. This file must be placed in the root of the internal memory of the microcontroller.
