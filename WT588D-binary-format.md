@@ -1,37 +1,37 @@
 ```
 0x00002 : Control Mode
-          0x02: One-Wire Serial Port
-          0x03: Three-Wire Serial Port
-          0x05: Key
-          0x08: 3X8 matrix key
-          0x0B: Parallel
+            0x02: One-Wire Serial Port
+            0x03: Three-Wire Serial Port
+            0x05: Key
+            0x08: 3X8 matrix key
+            0x0B: Parallel
 0x00004 : Sound Output
-          If Bit 0 is 0, it's DAC.
-          If Bit 0 is 1, it's PWM.
+            If Bit 0 is 0, it's DAC.
+            If Bit 0 is 1, it's PWM.
 0x00006 : BUSY Mode
-          If Bit 0 is 0, it's LOW.
-          If Bit 0 is 1, it's HIGH.
+            If Bit 0 is 0, it's LOW.
+            If Bit 0 is 1, it's HIGH.
 0x00007 : Pull High Resistor
-          If Bit 0 is 0, it's NO Pull High Resistor.
-          If Bit 0 is 1, it's Pull High Resistor.
+            If Bit 0 is 0, it's NO Pull High Resistor.
+            If Bit 0 is 1, it's Pull High Resistor.
 0x00008 : One-Wire / Key / Parallel control mode Key1 function
-          0x00: No Function
-          0x01: Edge retrigger
-          0x02: Edge no retrigger
-          0x03: level hold loop
-          0x04: level loop
-          0x05: on/off
-          0x06: next unloop
-          0x07: prev unloop
-          0x08: next loop
-          0x09: prev loop
-          0x0A: level unloop
-          0x0B: Pause
-          0x0C: VOL +
-          0x0D: Vol -
-          0x0E: Stop
+            0x00: No Function
+            0x01: Edge retrigger
+            0x02: Edge no retrigger
+            0x03: level hold loop
+            0x04: level loop
+            0x05: on/off
+            0x06: next unloop
+            0x07: prev unloop
+            0x08: next loop
+            0x09: prev loop
+            0x0A: level unloop
+            0x0B: Pause
+            0x0C: VOL +
+            0x0D: Vol -
+            0x0E: Stop
 0x00009 : One-Wire / Three-Wire / Key / Parallel control mode Key1 voice address
-          0x00~0xDB
+            0x00~0xDB
 0x0000A : One-Wire / Key control mode Key2 function
 0x0000B : One-Wire / Key control mode Key2 voice address
 0x0000C : One-Wire / Key control mode Key3 function
@@ -52,13 +52,13 @@
 0x0001B : One-Wire / Three-Wire / Key control mode Key10 voice address
 0x0001C : Last voice address occupied
 0x0001E : FLASH memory density
-          0x02: 2 Mbit
-          0x03: 4 Mbit
-          0x04: 8 Mbit
-          0x05: 16 Mbit
-          0x06: 32 Mbit
+            0x02: 2 Mbit
+            0x03: 4 Mbit
+            0x04: 8 Mbit
+            0x05: 16 Mbit
+            0x06: 32 Mbit
 0x0010A : 3X8 matrix key control mode Key1 voice address
-          0x00~0xDB
+            0x00~0xDB
 0x0010B : 3X8 matrix key control mode Key2 voice address
 0x0010C : 3X8 matrix key control mode Key3 voice address
 0x0010D : 3X8 matrix key control mode Key4 voice address
@@ -83,6 +83,7 @@
 0x00120 : 3X8 matrix key control mode Key23 voice address
 0x00121 : 3X8 matrix key control mode Key24 voice address
 0x00130~0x0022F : Voice group 0
+                    Each voice in the group will occupy 3 bytes here, so technically you can assign up to 85 voices per group.
 0x00230~0x0032F : Voice group 1
 0x00330~0x0042F : Voice group 2
 0x00430~0x0052F : Voice group 3
