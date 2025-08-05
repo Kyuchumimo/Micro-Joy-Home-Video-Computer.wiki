@@ -22,7 +22,7 @@ The port parameter can have 6 possible values, which correspond to a function of
 |0x04|waveform (0x00 used to do SCC access, 0x04 SCC+)|
 |0x05|test register|
 
-Knowing this, we can map the ports to the corresponding memory address by offsetting.
+Knowing this, we can map the ports to the corresponding memory address.
 
 We can also remove the GD3 tag. This contains information about the name, author, album, system and the software used to export the file. This can be left out, it doesn't affect anything if we remove it.
 
