@@ -1,10 +1,11 @@
 ```
 0x00002 : Control Mode
-            0x02: One-Wire Serial Port
-            0x03: Three-Wire Serial Port
-            0x05: Key
-            0x08: 3X8 matrix key
-            0x0B: Parallel
+            0x02: One Line Mode
+            0x03: Three Line Mode
+            0x04: Mp3 Mode
+            0x05: Key Mode
+            0x08: 3 x 8 Matrix Mode
+            0x0B: Parallel port mode
 0x00004 : Sound Output
             If Bit 0 is 0, it's DAC.
             If Bit 0 is 1, it's PWM.
@@ -14,7 +15,7 @@
 0x00007 : Pull High Resistor
             If Bit 0 is 0, it's NO Pull High Resistor.
             If Bit 0 is 1, it's Pull High Resistor.
-0x00008 : One-Wire / Key / Parallel control mode Key1 function
+0x00008 : One Line / Key / Parallel control mode Key1 function
             0x00: No Function
             0x01: Edge retrigger
             0x02: Edge no retrigger
@@ -30,60 +31,60 @@
             0x0C: VOL +
             0x0D: Vol -
             0x0E: Stop
-0x00009 : One-Wire / Three-Wire / Key / Parallel control mode Key1 voice address
+0x00009 : One Line / Three Line / Key / Parallel control mode Key1 voice address
             0x00~0xDB
-0x0000A : One-Wire / Key control mode Key2 function
-0x0000B : One-Wire / Key control mode Key2 voice address
-0x0000C : One-Wire / Key control mode Key3 function
-0x0000D : One-Wire / Key control mode Key3 voice address
+0x0000A : One Line / Key control mode Key2 function
+0x0000B : One Line / Key control mode Key2 voice address
+0x0000C : One Line / Key control mode Key3 function
+0x0000D : One Line / Key control mode Key3 voice address
 0x0000E : Key control mode Key4 function
 0x0000F : Key control mode Key4 voice address
-0x00010 : One-Wire / Key control mode Key5 function
-0x00011 : One-Wire / Three-Wire / Key control mode Key5 voice address
-0x00012 : One-Wire / Key control mode Key6 function
-0x00013 : One-Wire / Three-Wire / Key control mode Key6 voice address
-0x00014 : One-Wire / Key control mode Key7 function
-0x00015 : One-Wire / Three-Wire / Key control mode Key7 voice address
-0x00016 : One-Wire / Key control mode Key8 function
-0x00017 : One-Wire / Three-Wire / Key control mode Key8 voice address
-0x00018 : One-Wire / Key control mode Key9 function
-0x00019 : One-Wire / Three-Wire / Key control mode Key9 voice address
-0x0001A : One-Wire / Key control mode Key10 function
-0x0001B : One-Wire / Three-Wire / Key control mode Key10 voice address
-0x0001C : Last voice address occupied
+0x00010 : One Line / Key control mode Key5 function
+0x00011 : One Line / Three Line / Key control mode Key5 voice address
+0x00012 : One Line / Key control mode Key6 function
+0x00013 : One Line / Three Line / Key control mode Key6 voice address
+0x00014 : One Line / Key control mode Key7 function
+0x00015 : One Line / Three Line / Mp3 / Key control mode Key7 voice address
+0x00016 : One Line / Key control mode Key8 function
+0x00017 : One Line / Three Line / Mp3 / Key control mode Key8 voice address
+0x00018 : One Line / Key control mode Key9 function
+0x00019 : One Line / Three Line / Mp3 / Key control mode Key9 voice address
+0x0001A : One Line / Key control mode Key10 function
+0x0001B : One Line / Three Line / Mp3 / Key control mode Key10 voice address
+0x0001C : Off by one most significant voice address
 0x0001E : FLASH memory density
             0x02: 2 Mbit
             0x03: 4 Mbit
             0x04: 8 Mbit
             0x05: 16 Mbit
             0x06: 32 Mbit
-0x0010A : 3X8 matrix key control mode Key1 voice address
+0x0010A : 3 x 8 Matrix control mode Key1 voice address
             0x00~0xDB
-0x0010B : 3X8 matrix key control mode Key2 voice address
-0x0010C : 3X8 matrix key control mode Key3 voice address
-0x0010D : 3X8 matrix key control mode Key4 voice address
-0x0010E : 3X8 matrix key control mode Key5 voice address
-0x0010F : 3X8 matrix key control mode Key6 voice address
-0x00110 : 3X8 matrix key control mode Key7 voice address
-0x00111 : 3X8 matrix key control mode Key8 voice address
-0x00112 : 3X8 matrix key control mode Key9 voice address
-0x00113 : 3X8 matrix key control mode Key10 voice address
-0x00114 : 3X8 matrix key control mode Key11 voice address
-0x00115 : 3X8 matrix key control mode Key12 voice address
-0x00116 : 3X8 matrix key control mode Key13 voice address
-0x00117 : 3X8 matrix key control mode Key14 voice address
-0x00118 : 3X8 matrix key control mode Key15 voice address
-0x00119 : 3X8 matrix key control mode Key16 voice address
-0x0011A : 3X8 matrix key control mode Key17 voice address
-0x0011B : 3X8 matrix key control mode Key18 voice address
-0x0011C : 3X8 matrix key control mode Key19 voice address
-0x0011D : 3X8 matrix key control mode Key20 voice address
-0x0011E : 3X8 matrix key control mode Key21 voice address
-0x0011F : 3X8 matrix key control mode Key22 voice address
-0x00120 : 3X8 matrix key control mode Key23 voice address
-0x00121 : 3X8 matrix key control mode Key24 voice address
+0x0010B : 3 x 8 Matrix control mode Key2 voice address
+0x0010C : 3 x 8 Matrix control mode Key3 voice address
+0x0010D : 3 x 8 Matrix control mode Key4 voice address
+0x0010E : 3 x 8 Matrix control mode Key5 voice address
+0x0010F : 3 x 8 Matrix control mode Key6 voice address
+0x00110 : 3 x 8 Matrix control mode Key7 voice address
+0x00111 : 3 x 8 Matrix control mode Key8 voice address
+0x00112 : 3 x 8 Matrix control mode Key9 voice address
+0x00113 : 3 x 8 Matrix control mode Key10 voice address
+0x00114 : 3 x 8 Matrix control mode Key11 voice address
+0x00115 : 3 x 8 Matrix control mode Key12 voice address
+0x00116 : 3 x 8 Matrix control mode Key13 voice address
+0x00117 : 3 x 8 Matrix control mode Key14 voice address
+0x00118 : 3 x 8 Matrix control mode Key15 voice address
+0x00119 : 3 x 8 Matrix control mode Key16 voice address
+0x0011A : 3 x 8 Matrix control mode Key17 voice address
+0x0011B : 3 x 8 Matrix control mode Key18 voice address
+0x0011C : 3 x 8 Matrix control mode Key19 voice address
+0x0011D : 3 x 8 Matrix control mode Key20 voice address
+0x0011E : 3 x 8 Matrix control mode Key21 voice address
+0x0011F : 3 x 8 Matrix control mode Key22 voice address
+0x00120 : 3 x 8 Matrix control mode Key23 voice address
+0x00121 : 3 x 8 Matrix control mode Key24 voice address
 0x00130~0x0022F : Voice group 0
-                    Each voice in the group will occupy 3 bytes here, so you can assign up to 85 voices.
+            Each voice in the group will occupy 3 bytes here, so you can assign up to 85 voices.
 0x00230~0x0032F : Voice group 1
 0x00330~0x0042F : Voice group 2
 0x00430~0x0052F : Voice group 3
