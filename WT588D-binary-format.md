@@ -14,7 +14,7 @@
             0x01: HIGH
 0x00007 : Pull High Resistor
             0x00: NO Pull High Resistor
-            0x01: Pull High Resistor.
+            0x01: Pull High Resistor
 0x00008 : One Line / Key / Parallel control mode Key1 function
             0x00: No Function
             0x01: Edge retrigger
