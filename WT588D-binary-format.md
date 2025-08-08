@@ -7,14 +7,14 @@
             0x08: 3 x 8 Matrix Mode
             0x0B: Parallel port mode
 0x00004 : Sound Output
-            If Bit 0 is 0, it's DAC.
-            If Bit 0 is 1, it's PWM.
+            If 0, it's DAC.
+            If 1, it's PWM.
 0x00006 : BUSY Mode
-            If Bit 0 is 0, it's LOW.
-            If Bit 0 is 1, it's HIGH.
+            If 0, it's LOW.
+            If 1, it's HIGH.
 0x00007 : Pull High Resistor
-            If Bit 0 is 0, it's NO Pull High Resistor.
-            If Bit 0 is 1, it's Pull High Resistor.
+            If 0, it's NO Pull High Resistor.
+            If 1, it's Pull High Resistor.
 0x00008 : One Line / Key / Parallel control mode Key1 function
             0x00: No Function
             0x01: Edge retrigger
