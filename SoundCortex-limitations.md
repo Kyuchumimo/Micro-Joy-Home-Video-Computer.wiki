@@ -24,6 +24,9 @@ My advice is not to use envelopes, since amplitude changes can be emulated by so
 It is estimated that the emulation of the AY-3-8910 chip could be x1.4 times louder than it should be and becoming more prominent at higher volume values. Fortunately, Furnace has a mixer feature where you can compensate for the audio volume of each chip individually and get an idea of how it really sounds.  
 ![Image](https://github.com/user-attachments/assets/04f39f60-5993-454a-9be4-e7c4f253238a)
 
+* AY-3-8910 noise emulation is silent for some frequencies.  
+The AY-3-8910 noise emulation is inaudible or invalid for values 29, 30 and 31 of the “noise freq” parameter in the AY-3-8910/SSG instruments in Furnace. These values in binary correspond to 00010, 00001, and 00000 respectively in register 6 of the AY-3-8910.  
+
 ## Konami SCC+ emulation  
 * SoundCortex only emulates a limited range of frequencies of the Konami SCC+ (G#--1 (G sharp, octave minus one) to F-5 (F, octave five)).  
 _See: https://github.com/toyoshim/SoundCortex/issues/7_  
