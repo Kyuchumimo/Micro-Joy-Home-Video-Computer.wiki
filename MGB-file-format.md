@@ -11,7 +11,7 @@ It is used to indicate what type of content the binary has.
 ```
 Map Chunk       -> 1 << 0  
 Colorset Chunk  -> 1 << 1  
-Character Chunk -> 1 << 2  
+Character Data Chunk -> 1 << 2  
 Sprite Chunk    -> 1 << 3  
 ```
 * **0x05: mapCount**  
