@@ -9,10 +9,10 @@ MG
 * **0x04: chunkFlags**  
 It is used to indicate what type of content the binary has.
 ```
-Map Chunk       -> 1 << 0  
-Colorset Chunk  -> 1 << 1  
-Character Data Chunk -> 1 << 2  
-Sprite Chunk    -> 1 << 3  
+Map Chunk             -> 1 << 0  
+Colorset Chunk        -> 1 << 1  
+Character Data Chunk  -> 1 << 2  
+Sprite Chunk          -> 1 << 3  
 ```
 * **0x05: mapCount**  
 This byte indicates the number of maps available from the Map Data. If this is so, in theory you can make up to 256 maps, each with its own area.
