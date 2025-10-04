@@ -1,12 +1,15 @@
-MGB is the file format that [Magellan](https://github.com/Rasmus-M/magellan) exports containing binary data.
+MGB is the file format that [Magellan](https://github.com/Rasmus-M/magellan) exports containing binary data.  
+See: https://github.com/Rasmus-M/magellan/blob/master/src/com/dreamcodex/ti/exporters/BinaryFileExporter.java
+ and https://github.com/Rasmus-M/magellan/blob/master/dist/magellan_binary.txt  
 
 * **0x00: BIN_HEADER_MAG**  
 MG
 * **0x02: BIN_HEADER_VER**  
-02
+02 and 03 are valid
 * **0x04: chunkFlags**  
 It is used to indicate what type of content the binary has.
 ```
+Map Chunk       -> 1 << 0  
 Colorset Chunk  -> 1 << 1  
 Character Chunk -> 1 << 2  
 Sprite Chunk    -> 1 << 3  
@@ -43,7 +46,7 @@ Map height
 * **0x1118: map screen color**  
 This byte contains the backdrop color. The backdrop color can be selected from the screen ComboBox.
 * **0x1119: Map Data**  
-If the option "Current Map Only" in the export settings is checked, this chunk will appear here.
+If the option "Include Map Data" in the export settings is checked, this chunk will appear here.
 This chunk contains the TMS9918 graphics name table (768 bytes).
 
 ⚠️ _Note: Before exporting the binary, verify that you have a single 32x24 character map and that Expanded Character Set and Graphics 1 Color Mode are checked in the options tab._  
