@@ -5,7 +5,7 @@ See: https://github.com/Rasmus-M/magellan/blob/master/src/com/dreamcodex/ti/expo
 * **0x00: BIN_HEADER_MAG**  
 MG
 * **0x02: BIN_HEADER_VER**  
-02 and 03 are valid
+02 and 03 are known to exist.
 * **0x04: chunkFlags**  
 It is used to indicate what type of content the binary has.
 ```
