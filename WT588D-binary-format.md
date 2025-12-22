@@ -303,5 +303,5 @@
 0x15A10~0x15B0F : Voice group 216
 0x15B10~0x15C0F : Voice group 217
 0x15C10~0x15D0F : Voice group 218
-0x15D10~0x15E0A : Voice group 219
+0x15D10~0x15E0F : Voice group 219
 ```
