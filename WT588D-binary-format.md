@@ -2,11 +2,12 @@
 
 ```
 0x00002 : Control Mode
-            0x02: One Line Mode
-            0x03: Three Line Mode
-            0x04: Mp3 Mode
-            0x05: Key Mode
-            0x08: 3 x 8 Matrix Mode
+            0x02: One wire serial mode
+            0x03: Three wire serial mode
+            0x04: MP3 Mode
+            0x05: Button mode
+            0x06: Two line serial mode
+            0x08: 3 x 8 Matrix button mode
             0x0B: Parallel port mode
 0x00004 : Sound Output
             0x00: DAC
@@ -60,6 +61,8 @@
             0x04: 8 Mbit
             0x05: 16 Mbit
             0x06: 32 Mbit
+            0x07: 64 Mbit
+            0x08: 128 Mbit
 0x0010A : 3 x 8 Matrix control mode Key1 voice address
             0x00~0xDB
 ...
