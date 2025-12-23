@@ -64,10 +64,14 @@
             0x00~0xDB
 ...
 0x00121 : 3 x 8 Matrix control mode Key24 voice address
-0x00130~0x0022F : Voice group 0
-            Each voice in the group will occupy 3 bytes here, so you can assign up to 85 voices.
+0x00130~0x0022F : Voice 00H group
+            Each voice group will occupy 3 bytes here, so you can assign up to 85 voices.
+
+            44 00 aa
+
+            aa: 0x00~0xDB
 ...
-0x15D10~0x15E0F : Voice group 219
+0x15D10~0x15E0F : Voice dbH group
 0x17000~0x17007 : Loaded Wav No. 001 data stream offset
             Each data stream offset will occupy 8 bytes here, so you can load up to 510 voices.
             The WT588D microcontroller can only access up to 32 MBit (0x3FFFFF) of memory due to the range
@@ -82,7 +86,8 @@
             * e becomes (e - 8) >> 1
 
             ((e - 8) >> 1) << 20 | (((f>>1) + (8 * ((e) & 0x01))) & 0x0F) << 16 | (((c) - (8 * (1 - ((f) & 0x01)))) & 0x0F) << 12 | d << 8 | a << 4 | b
-            
+...
+0x17FE8~0x17FEF : Loaded Wav No. 510 data stream offset
 0x17FF0~0x17FF3 : "WMdM" ident
 0x17FF4~0x17FF5 : Loaded Wav No. 001 sample rate
             0x7017: 6 kHz
