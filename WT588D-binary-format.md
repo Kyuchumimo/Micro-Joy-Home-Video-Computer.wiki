@@ -6,7 +6,7 @@
             0x03: Three wire serial mode
             0x04: MP3 Mode
             0x05: Button mode
-            0x06: Two line serial mode
+            0x06: Two line serial mode (WT588S only)
             0x08: 3 x 8 Matrix button mode
             0x0B: Parallel port mode
 0x00004 : Sound Output
@@ -61,8 +61,8 @@
             0x04: 8 Mbit
             0x05: 16 Mbit
             0x06: 32 Mbit
-            0x07: 64 Mbit
-            0x08: 128 Mbit
+            0x07: 64 Mbit (WT588S only)
+            0x08: 128 Mbit (WT588S only)
 0x0010A : 3 x 8 Matrix control mode Key1 voice address
             0x00~0xDB
 ...
@@ -93,6 +93,12 @@
 0x17FE8~0x17FEF : Loaded Wav No. 510 data stream offset
 0x17FF0~0x17FF3 : "WMdM" ident
 0x17FF4~0x17FF5 : Loaded Wav No. 001 sample rate
-            0x7017: 6 kHz
-            0xF055: 22 kHz
+            0x7017: 6kHz
+            0x401F: 8kHz
+            0x1027: 10kHz
+            0xE02E: 12kHz
+            0xB036: 14kHz
+            0x803E: 16kHz
+            0x5046: 18kHz
+            0xF055: 22kHz
 ```
