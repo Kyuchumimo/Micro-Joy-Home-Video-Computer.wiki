@@ -10,10 +10,11 @@ There are no libraries for video, since it is embedded in [boot.py](https://gith
 
 * Audio  
 [music76489.py](https://github.com/Kyuchumimo/micropython-sn76489/blob/main/music76489.py) -> for SN76489 + 74HC595. SPI interface  
-musicavray.py -> for ATmega8/48/88/168/328. UART interface  
-musicz284.py -> for YMZ284 + 74HC595. SPI interface  
-music810.py -> for LPC810/812. I2C interface  
-wt588d.py -> for WT588D. Three-wire serial port control mode or One-wire serial port control mode  
+[musicavray.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/blob/main/lib/musicavray.py) -> for ATmega8/48/88/168/328. UART interface  
+[musicz284.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/blob/main/lib/musicz284.py) -> for YMZ284 + 74HC595. SPI interface  
+[music810_i2c.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/blob/main/lib/music810_i2c.py) -> for LPC810/812. I2C interface  
+[music810_spi.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/blob/main/lib/music810_spi.py) -> for LPC810/812. SPI interface  
+[wt588d.py](https://github.com/Kyuchumimo/Micro-Joy-Home-Video-Computer/blob/main/lib/wt588d.py) -> for WT588D. Three-wire serial port control mode or One-wire serial port control mode  
 
 * IO  
 [sr74hc595_spi.py](https://github.com/mcauser/micropython-74hc595/blob/master/src/sr74hc595_spi.py) -> for 74HC595. SPI interface  
