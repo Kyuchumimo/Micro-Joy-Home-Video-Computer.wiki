@@ -11,6 +11,10 @@ Like the VDP, in most cases there is no need to read the memory/registers of the
 For these cases, it is necessary to read its byte and modify the bits we are interested in. If we do not read the byte previously, we will not know the state in which the memory or register is, so we will have to modify all the bits completely.  
 The solution would be that by means of software, if data is written to these registers or memory addresses, the data should be kept in a variable in the music library itself or in a global variable.
 
+* SoundCortex is not readable in its SPI peripheral form.  
+Reviewing the source code, it can be seen that there is no function to read the SPI bus.  
+_See: https://github.com/toyoshim/SoundCortex/blob/master/src/SoundCortex.c#L102_
+
 ## AY-3-8910 emulation  
 * SoundCortex does not support AY-3-8910 envelopes.  
 _See: https://github.com/toyoshim/SoundCortex/issues/2_  
