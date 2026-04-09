@@ -8,6 +8,6 @@ Its purpose is to check that the hardware responds correctly, i.e. if there is n
 
 Additionally it also checks if an external memory exists, if so, it executes its content. Think of it as if it were a media or cartridge.
 
-Due to the modular architecture of the computer and the fact that it communicates with the hardware using communications protocols that do not perform acknowledgment for its operation, the computer does not know if a particular component is present or missing (except for the external memory). This has the advantage that the computer can function even if one or more components are missing.
+Due to the modular architecture of the computer and the fact that it communicates with the hardware using communications protocols that do not perform acknowledgment for its operation, the computer does not know if a particular component is present or missing (except for external memory or I2C peripherals). This has the advantage that the computer can function even if one or more components are missing.
 
 This file **must be present in the root of the internal memory** of the microcontroller.
