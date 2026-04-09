@@ -4,10 +4,10 @@
 Micro Joy Home Video Computer is a hardware-based and free and open source software (FOSS) setup for a DIY retro styled home computer.
 
 This home computer must meet the following minimum requirements:
-* MCU: RP2040 with MicroPython
-* AUDIO: AY-3-8910 compatible Programmable Sound Generator (PSG)
-* VIDEO: TMS9918 compatible Video Display Processor (VDP)
-* INPUT: Parallel In Serial Out (PISO) Shift Register based gamepad
+* MCU: RP2xxx compatible microcontroller unit with MicroPython
+* AUDIO: AY-3-8910 compatible Programmable Sound Generator
+* VIDEO: TMS9918 compatible Video Display Processor
+* INPUT: Parallel-load Serial-out shift register based gamepad
 
 To make a retro styled game, the whole process of creation takes place under some technical limitations:
 
