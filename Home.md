@@ -3,7 +3,7 @@
 # Micro Joy Home Video Computer
 Micro Joy Home Video Computer is a hardware-based and free and open source software (FOSS) setup for a DIY retro styled home computer.
 
-This home computer must meet the following minimum requirements:
+This home computer must meet the following hardware requirements:
 * MCU: RP2xxx compatible microcontroller unit with MicroPython
 * AUDIO: AY-3-8910 compatible Programmable Sound Generator
 * VIDEO: TMS9918 compatible Video Display Processor
